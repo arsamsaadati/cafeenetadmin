@@ -1,0 +1,4764 @@
+{
+  "schemaVersion": 2,
+  "admins": [
+    {
+      "id": 1,
+      "username": "admin",
+      "passwordHash": "scrypt:d91fbe60d7a1e799139d8b6b1b3cf25a:79510c5ca8af4dc2b5d33f7888bb65bd7b30d1c27afd2201629005784c6b1c71bec6c158a81ec9c5f12aa6adefc3ac4892c62f22f545fa30bd556578499b8fc7",
+      "displayName": "آرسام سعادتی",
+      "role": "super_admin",
+      "phone": "02188001234",
+      "specialtyCategories": [],
+      "presenceStatus": "online",
+      "isActive": true,
+      "commissionRule": {
+        "mode": "global",
+        "ratePercent": 40,
+        "fixedAmountToman": 0
+      },
+      "lastLoginAt": "2026-12-30 18:59:47",
+      "lastSeenAtMs": 1798657188571,
+      "lastCompletedAtMs": null,
+      "createdAt": "2026-12-30 18:59:32"
+    },
+    {
+      "id": 2,
+      "username": "ali.rezaei",
+      "passwordHash": "scrypt:bc479d1322fec6e0459a8da7b599815f:f195555daee4a47309407de5f13b184a519f5cf6cd06d33183434ed634e9cce06d09e7052a48992dbff45c16d3e4176a9fe36cec1ab35f10a9409a5fab805621",
+      "displayName": "علی رضایی",
+      "role": "operator",
+      "phone": "09121014421",
+      "specialtyCategories": [
+        "vehicle",
+        "tax",
+        "identity"
+      ],
+      "presenceStatus": "offline",
+      "isActive": true,
+      "commissionRule": {
+        "mode": "global",
+        "ratePercent": 40,
+        "fixedAmountToman": 0
+      },
+      "lastLoginAt": "2026-12-30 18:59:59",
+      "lastSeenAtMs": 1798657199453,
+      "lastCompletedAtMs": 1798654892723,
+      "createdAt": "2026-11-30 18:59:32"
+    },
+    {
+      "id": 3,
+      "username": "sara.mohammadi",
+      "passwordHash": "scrypt:f61a7a983500ac95a7214e23ee0f92af:00d688bf7929fe1862caa1b60dbb190536db17cc82f8a9a3b41ca0a6b71524a8cca9cb42f2841b9bf55a10cc83f8c6442c860ccf346da3c41e858d96aae96770",
+      "displayName": "سارا محمدی",
+      "role": "operator",
+      "phone": "09123045582",
+      "specialtyCategories": [
+        "education",
+        "typing",
+        "digital"
+      ],
+      "presenceStatus": "online",
+      "isActive": true,
+      "commissionRule": {
+        "mode": "profit_percent",
+        "ratePercent": 45,
+        "fixedAmountToman": 0
+      },
+      "lastLoginAt": "2026-12-30 17:49:32",
+      "lastSeenAtMs": 1798657112723,
+      "lastCompletedAtMs": 1798651472723,
+      "createdAt": "2026-12-02 18:59:32"
+    },
+    {
+      "id": 4,
+      "username": "reza.karimi",
+      "passwordHash": "scrypt:8763f4dd312478bc65c21784c84ef901:67fbd4f0e32862181ece17ed0b5ae2db979dd0bad9546da0970ca91fa173b75871a5d4f1447464c41b09cb6c729c8f16f05cd003dddff284bd71782bfca0c791",
+      "displayName": "رضا کریمی",
+      "role": "operator",
+      "phone": "09357128890",
+      "specialtyCategories": [
+        "judicial",
+        "financial",
+        "insurance"
+      ],
+      "presenceStatus": "online",
+      "isActive": true,
+      "commissionRule": {
+        "mode": "hybrid",
+        "ratePercent": 25,
+        "fixedAmountToman": 12000
+      },
+      "lastLoginAt": "2026-12-30 18:44:32",
+      "lastSeenAtMs": 1798657112723,
+      "lastCompletedAtMs": 1798656212723,
+      "createdAt": "2026-12-05 18:59:32"
+    },
+    {
+      "id": 5,
+      "username": "maryam.ahmadi",
+      "passwordHash": "scrypt:9b4569fd14ea552ef5e782587983c47a:f2fc807b998aad602c7c153178c79295827d4850e070910d4ea003bb647d84931a1237b76f51e5a1b45e19cb9286f8da5d22485192ba9eb772af7b110092cf9f",
+      "displayName": "مریم احمدی",
+      "role": "operator",
+      "phone": "09198223104",
+      "specialtyCategories": [
+        "travel",
+        "digital",
+        "typing"
+      ],
+      "presenceStatus": "offline",
+      "isActive": true,
+      "commissionRule": {
+        "mode": "fixed_per_order",
+        "ratePercent": 0,
+        "fixedAmountToman": 25000
+      },
+      "lastLoginAt": "2026-12-30 14:39:32",
+      "lastSeenAtMs": 1798645772723,
+      "lastCompletedAtMs": 1798644872723,
+      "createdAt": "2026-12-10 18:59:32"
+    }
+  ],
+  "settings": {
+    "catalog_version": "2",
+    "store_notice_fa": "دفتر خدمات اینترنتی مستقل آرسام — تمامی قیمت‌ها، دسته‌ها و فرم‌ها از پنل ادمین به‌روزرسانی می‌شوند.",
+    "support_phone": "02188001234",
+    "default_otp_mode": "1"
+  },
+  "accountingSettings": {
+    "globalMethod": "profit_percent",
+    "grossPercent": 25,
+    "profitPercent": 40,
+    "fixedAmountToman": 20000,
+    "hybridFixedToman": 10000,
+    "hybridProfitPercent": 25,
+    "defaultCostRatioPercent": 30,
+    "tiers": [
+      {
+        "minOrders": 0,
+        "maxOrders": 10,
+        "percent": 30
+      },
+      {
+        "minOrders": 11,
+        "maxOrders": 25,
+        "percent": 40
+      },
+      {
+        "minOrders": 26,
+        "maxOrders": null,
+        "percent": 50
+      }
+    ]
+  },
+  "categories": [
+    {
+      "id": "vehicle",
+      "titleFa": "خودرو و موتور",
+      "shortTitleFa": "خودرو",
+      "iconKey": "car",
+      "colorHex": "#1668F3",
+      "subtitleFa": "خلافی، تعویض پلاک، عوارض، ثبت‌نام و کارت سوخت",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "education",
+      "titleFa": "تحصیلی و کنکور",
+      "shortTitleFa": "تحصیلی",
+      "iconKey": "school",
+      "colorHex": "#2F80ED",
+      "subtitleFa": "کنکور، دانشگاه، مدارس، کتاب درسی و پایان‌نامه",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "judicial",
+      "titleFa": "قضایی و ثبتی",
+      "shortTitleFa": "قضایی",
+      "iconKey": "gavel",
+      "colorHex": "#6C5CE7",
+      "subtitleFa": "ثنا، ابلاغیه‌ها، عدل ایران، سخا و شکواییه",
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "identity",
+      "titleFa": "هویتی و یارانه",
+      "shortTitleFa": "هویتی",
+      "iconKey": "badge",
+      "colorHex": "#00A8E8",
+      "subtitleFa": "یارانه، دهک‌بندی، کالابرگ، کد پستی و کارت ملی",
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "financial",
+      "titleFa": "مالی و بانکی",
+      "shortTitleFa": "مالی",
+      "iconKey": "bank",
+      "colorHex": "#16C98F",
+      "subtitleFa": "چک صیادی، مشاوره وام، سجام، بورس و قبوض",
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "id": "insurance",
+      "titleFa": "بیمه و تأمین اجتماعی",
+      "shortTitleFa": "بیمه",
+      "iconKey": "shield",
+      "colorHex": "#0984E3",
+      "subtitleFa": "سوابق بیمه، فیش بازنشستگی، شخص ثالث و سلامت",
+      "sortOrder": 6,
+      "isActive": true
+    },
+    {
+      "id": "tax",
+      "titleFa": "مالیاتی و کسب‌وکار",
+      "shortTitleFa": "مالیاتی",
+      "iconKey": "calc",
+      "colorHex": "#00B894",
+      "subtitleFa": "اظهارنامه، کد اقتصادی، جواز کسب و خودنویس",
+      "sortOrder": 7,
+      "isActive": true
+    },
+    {
+      "id": "travel",
+      "titleFa": "سفر و رزرو",
+      "shortTitleFa": "سفر",
+      "iconKey": "flight",
+      "colorHex": "#7C4DFF",
+      "subtitleFa": "هواپیما، قطار، اتوبوس و اقامتگاه",
+      "sortOrder": 8,
+      "isActive": true
+    },
+    {
+      "id": "typing",
+      "titleFa": "تایپ و ترجمه",
+      "shortTitleFa": "تایپ و اسناد",
+      "iconKey": "doc",
+      "colorHex": "#00B4D8",
+      "subtitleFa": "تایپ، نامه اداری، PDF، ترجمه و صوت به متن",
+      "sortOrder": 9,
+      "isActive": true
+    },
+    {
+      "id": "digital",
+      "titleFa": "طراحی و خدمات وب",
+      "shortTitleFa": "طراحی",
+      "iconKey": "palette",
+      "colorHex": "#FF7A00",
+      "subtitleFa": "رزومه، لوگو، پاورپوینت، ثبت آگهی و سفارشی",
+      "sortOrder": 10,
+      "isActive": true
+    }
+  ],
+  "services": [
+    {
+      "id": "car_violation",
+      "categoryId": "vehicle",
+      "titleFa": "استعلام و راهنمای خلافی خودرو",
+      "shortTitleFa": "خلافی خودرو",
+      "descriptionFa": "تهیه گزارش کامل جرایم رانندگی با جزئیات و تصویر دوربین همراه با راهنمای پرداخت یا ثبت اعتراض.",
+      "simpleTipFa": "کافیه عکس کارت ماشین را بفرستید و پلاک را بنویسید؛ بقیه کار با ماست.",
+      "feeToman": 35000,
+      "baseCostToman": 11000,
+      "turnaroundFa": "۱۵ تا ۳۰ دقیقه",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": true,
+      "badgeTextFa": "پیشنهاد ویژه",
+      "accentHex": "#FF7A00",
+      "iconKey": "",
+      "requiredDocs": [
+        "تصویر پشت کارت خودرو یا بارکد ۸/۹ رقمی",
+        "شماره پلاک کامل خودرو",
+        "کد ملی مالک"
+      ],
+      "stepsFa": [
+        "پلاک و عکس کارت ماشین را وارد کنید",
+        "کارشناس آرسام جرایم را بررسی می‌کند",
+        "فایل گزارش کامل برای شما ارسال می‌شود"
+      ],
+      "formFields": [
+        {
+          "key": "plate",
+          "labelFa": "شماره پلاک خودرو",
+          "hintFa": "مثال: ۱۲ الف ۳۴۵ ایران ۶۶",
+          "type": "PLATE",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "owner_national",
+          "labelFa": "کد ملی مالک خودرو",
+          "hintFa": "۱۰ رقم بدون خط تیره",
+          "type": "NATIONAL_CODE",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "barcode",
+          "labelFa": "شماره بارکد پشت کارت خودرو",
+          "hintFa": "اختیاری اگر عکس کارت را می‌فرستید",
+          "type": "NUMBER",
+          "required": false,
+          "options": []
+        },
+        {
+          "key": "car_card_photo",
+          "labelFa": "عکس روی و پشت کارت خودرو",
+          "hintFa": "واضح و خوانا از گالری انتخاب کنید",
+          "type": "IMAGE",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "plate_appointment",
+      "categoryId": "vehicle",
+      "titleFa": "نوبت‌دهی اینترنتی تعویض پلاک",
+      "shortTitleFa": "نوبت تعویض پلاک",
+      "descriptionFa": "اخذ نوبت رسمی مراکز تعویض پلاک خودرو و موتورسیکلت در تاریخ و شهر دلخواه شما با تحویل برگه نوبت.",
+      "simpleTipFa": "فقط شهر و روز دلخواهتان را انتخاب کنید تا اولین نوبت خالی برایتان گرفته شود.",
+      "feeToman": 55000,
+      "baseCostToman": 17000,
+      "turnaroundFa": "۳۰ تا ۶۰ دقیقه",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": true,
+      "badgeTextFa": "سریع",
+      "accentHex": "#1668F3",
+      "iconKey": "",
+      "requiredDocs": [
+        "کد ملی مالک/خریدار",
+        "شماره تماس به نام متقاضی",
+        "برگ سبز یا کارت خودرو"
+      ],
+      "stepsFa": [
+        "شهر و نوع خودرو را مشخص کنید",
+        "کارشناس نزدیک‌ترین نوبت آزاد را رزرو می‌کند",
+        "برگه تاییدیه نوبت ارسال می‌شود"
+      ],
+      "formFields": [
+        {
+          "key": "city",
+          "labelFa": "شهر و مرکز تعویض پلاک",
+          "hintFa": "مثال: تهران - میثم",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "vehicle_type",
+          "labelFa": "نوع وسیله نقلیه",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "سواری",
+            "وانت",
+            "موتورسیکلت",
+            "سنگین"
+          ]
+        },
+        {
+          "key": "buyer_national",
+          "labelFa": "کد ملی متقاضی",
+          "hintFa": "۱۰ رقم",
+          "type": "NATIONAL_CODE",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "preferred_date",
+          "labelFa": "تاریخ پیشنهادی",
+          "hintFa": "مثال: ۱۴۰۵/۱۰/۲۰",
+          "type": "DATE",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "green_sheet",
+          "labelFa": "تصویر برگ سبز یا کارت خودرو",
+          "hintFa": "اختیاری برای دقت بیشتر",
+          "type": "IMAGE",
+          "required": false,
+          "options": []
+        }
+      ],
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "freeway_toll",
+      "categoryId": "vehicle",
+      "titleFa": "استعلام عوارض آزادراهی و طرح ترافیک",
+      "shortTitleFa": "عوارض آزادراهی",
+      "descriptionFa": "گزارش تجمیعی عوارض آزادراه‌ها، طرح ترافیک و عوارض سالانه شهرداری خودرو.",
+      "simpleTipFa": "شماره پلاک را بنویسید تا لیست کامل بدهی‌های جاده و طرح برایتان ارسال شود.",
+      "feeToman": 25000,
+      "baseCostToman": 8000,
+      "turnaroundFa": "۱۵ دقیقه",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#1668F3",
+      "iconKey": "",
+      "requiredDocs": [
+        "شماره پلاک خودرو",
+        "کد ملی مالک"
+      ],
+      "stepsFa": [
+        "ورود شماره پلاک",
+        "دریافت گزارش بدهی‌ها",
+        "ارسال فایل تفکیکی"
+      ],
+      "formFields": [
+        {
+          "key": "plate",
+          "labelFa": "شماره پلاک خودرو",
+          "hintFa": "مثال: ۵۵ ب ۷۸۹ ایران ۱۱",
+          "type": "PLATE",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "owner_national",
+          "labelFa": "کد ملی مالک",
+          "hintFa": "۱۰ رقم",
+          "type": "NATIONAL_CODE",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 3,
+      "isActive": true
+    },
+    {
+      "id": "car_registration",
+      "categoryId": "vehicle",
+      "titleFa": "ثبت‌نام طرح‌های فروش خودرو داخلی و وارداتی",
+      "shortTitleFa": "ثبت‌نام خودرو",
+      "descriptionFa": "ثبت‌نام در طرح‌های عادی، جوانی جمعیت و فرسوده (ایران‌خودرو، سایپا، بهمن‌موتور و سامانه وارداتی).",
+      "simpleTipFa": "نوع طرح را انتخاب کنید؛ ما فرم را بدون خطا و قبل از پایان مهلت ثبت می‌کنیم.",
+      "feeToman": 95000,
+      "baseCostToman": 29000,
+      "turnaroundFa": "همان روز",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": true,
+      "badgeTextFa": "پرمتقاضی",
+      "accentHex": "#1668F3",
+      "iconKey": "",
+      "requiredDocs": [
+        "کارت ملی",
+        "اطلاعات گواهینامه (برای طرح عادی)",
+        "شماره موبایل به نام متقاضی"
+      ],
+      "stepsFa": [
+        "انتخاب طرح و خودرو",
+        "بررسی شرایط و ثبت اطلاعات",
+        "تحویل رسید و کد رهگیری"
+      ],
+      "formFields": [
+        {
+          "key": "plan_type",
+          "labelFa": "نوع طرح ثبت‌نام",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "طرح عادی",
+            "جوانی جمعیت (مادران)",
+            "خودرو فرسوده",
+            "خودرو وارداتی"
+          ]
+        },
+        {
+          "key": "car_model",
+          "labelFa": "خودرو یا شرکت مورد نظر",
+          "hintFa": "مثال: پژو ۲۰۷ / تارا / کوییک",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "birth_date",
+          "labelFa": "تاریخ تولد",
+          "hintFa": "مثال: ۱۳۷۲/۰۵/۱۴",
+          "type": "DATE",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "national_card_img",
+          "labelFa": "تصویر کارت ملی متقاضی",
+          "hintFa": "روشن و خوانا",
+          "type": "IMAGE",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 4,
+      "isActive": true
+    },
+    {
+      "id": "fuel_card",
+      "categoryId": "vehicle",
+      "titleFa": "درخواست و پیگیری کارت سوخت المثنی",
+      "shortTitleFa": "کارت سوخت",
+      "descriptionFa": "راهنمایی و ثبت درخواست کارت سوخت المثنی، پیگیری مرسوله پستی و بررسی وضعیت سهمیه.",
+      "simpleTipFa": "برای پیگیری کارت سوخت فقط شماره پلاک و برگ سبز لازم است.",
+      "feeToman": 45000,
+      "baseCostToman": 14000,
+      "turnaroundFa": "۳۰ دقیقه",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#0984E3",
+      "iconKey": "",
+      "requiredDocs": [
+        "تصویر برگ سبز خودرو",
+        "کارت ملی مالک"
+      ],
+      "stepsFa": [
+        "ارسال برگ سبز",
+        "ثبت درخواست پیگیری",
+        "اعلام وضعیت و کد رهگیری پستی"
+      ],
+      "formFields": [
+        {
+          "key": "plate",
+          "labelFa": "شماره پلاک",
+          "hintFa": "کامل بنویسید",
+          "type": "PLATE",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "vin",
+          "labelFa": "شماره VIN برگ سبز",
+          "hintFa": "شماره ۱۷ کاراکتری روی کارت/برگ سبز",
+          "type": "TEXT",
+          "required": false,
+          "options": []
+        },
+        {
+          "key": "green_card",
+          "labelFa": "تصویر برگ سبز خودرو",
+          "hintFa": "واضح انتخاب کنید",
+          "type": "IMAGE",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 5,
+      "isActive": true
+    },
+    {
+      "id": "car_transfer_tax",
+      "categoryId": "vehicle",
+      "titleFa": "محاسبه و راهنمای مالیات نقل‌وانتقال خودرو",
+      "shortTitleFa": "مالیات نقل‌وانتقال",
+      "descriptionFa": "بررسی دقیق مبلغ مالیات نقل‌وانتقال خودرو و تهیه برگه راهنما پیش از مراجعه به دفترخانه یا تعویض پلاک.",
+      "simpleTipFa": "مدل و سال ساخت خودرو را وارد کنید تا دقیق‌ترین مبلغ برایتان محاسبه شود.",
+      "feeToman": 50000,
+      "baseCostToman": 15000,
+      "turnaroundFa": "۱ ساعت",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#00B894",
+      "iconKey": "",
+      "requiredDocs": [
+        "برگ سبز خودرو",
+        "کد ملی فروشنده"
+      ],
+      "stepsFa": [
+        "دریافت مشخصات خودرو",
+        "محاسبه و استعلام مالیات",
+        "ارسال فایل برگه راهنما"
+      ],
+      "formFields": [
+        {
+          "key": "car_name",
+          "labelFa": "تیپ و سال ساخت خودرو",
+          "hintFa": "مثال: دنا پلاس ۱۴۰۲",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "seller_national",
+          "labelFa": "کد ملی فروشنده",
+          "hintFa": "۱۰ رقم",
+          "type": "NATIONAL_CODE",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "green_sheet",
+          "labelFa": "تصویر برگ سبز",
+          "hintFa": "اختیاری",
+          "type": "IMAGE",
+          "required": false,
+          "options": []
+        }
+      ],
+      "sortOrder": 6,
+      "isActive": true
+    },
+    {
+      "id": "scrap_car",
+      "categoryId": "vehicle",
+      "titleFa": "ثبت‌نام طرح اسقاط خودروهای فرسوده",
+      "shortTitleFa": "اسقاط خودرو",
+      "descriptionFa": "آماده‌سازی پرونده و ثبت درخواست نوسازی و جایگزینی خودروهای فرسوده.",
+      "simpleTipFa": "اگر خودروتان فرسوده است عکس کارت و برگ سبز آن را ارسال کنید.",
+      "feeToman": 85000,
+      "baseCostToman": 26000,
+      "turnaroundFa": "۱ روز کاری",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#607496",
+      "iconKey": "",
+      "requiredDocs": [
+        "تصویر برگ سبز و کارت خودرو",
+        "کارت ملی مالک"
+      ],
+      "stepsFa": [
+        "ارسال مدارک خودرو",
+        "ثبت درخواست در نوسازی",
+        "تحویل کد پیگیری"
+      ],
+      "formFields": [
+        {
+          "key": "car_year",
+          "labelFa": "مدل و سال ساخت",
+          "hintFa": "مثال: پراید ۱۳۸۶",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "plate",
+          "labelFa": "شماره پلاک",
+          "hintFa": "کامل",
+          "type": "PLATE",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "doc_photo",
+          "labelFa": "تصویر برگ سبز",
+          "hintFa": "از گالری انتخاب کنید",
+          "type": "IMAGE",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 7,
+      "isActive": true
+    },
+    {
+      "id": "konkur_reg",
+      "categoryId": "education",
+      "titleFa": "ثبت‌نام کنکور سراسری، ارشد و دکتری",
+      "shortTitleFa": "ثبت‌نام کنکور",
+      "descriptionFa": "ثبت‌نام بدون خطای آزمون‌های سازمان سنجش شامل کنکور سراسری، کارشناسی ارشد، دکتری و آزمون‌های استخدامی.",
+      "simpleTipFa": "عکس پرسنلی و اطلاعات شناسنامه را بفرستید؛ کارت و رسید ثبت‌نام برایتان ارسال می‌شود.",
+      "feeToman": 120000,
+      "baseCostToman": 36000,
+      "turnaroundFa": "۱ تا ۳ ساعت",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": true,
+      "badgeTextFa": "پرمتقاضی",
+      "accentHex": "#2F80ED",
+      "iconKey": "",
+      "requiredDocs": [
+        "عکس پرسنلی جدید",
+        "تصویر صفحه اول شناسنامه و کارت ملی",
+        "کد سوابق یا مدرک قبلی"
+      ],
+      "stepsFa": [
+        "ارسال عکس و مدارک شناسایی",
+        "تنظیم فرم و بازبینی نهایی با شما",
+        "ارسال فایل رسید ثبت‌نام"
+      ],
+      "formFields": [
+        {
+          "key": "exam_type",
+          "labelFa": "نوع آزمون",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "کنکور سراسری",
+            "کارشناسی ارشد",
+            "دکتری تخصصی",
+            "آزمون استخدامی",
+            "نظام مهندسی"
+          ]
+        },
+        {
+          "key": "field",
+          "labelFa": "رشته یا گروه آزمایشی",
+          "hintFa": "مثال: تجربی / مهندسی کامپیوتر",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "father_name",
+          "labelFa": "نام پدر",
+          "hintFa": "مطابق شناسنامه",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "id_photo",
+          "labelFa": "عکس پرسنلی ۳×۴ جدید",
+          "hintFa": "زمینه روشن و صاف",
+          "type": "IMAGE",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "shenasnameh_photo",
+          "labelFa": "تصویر صفحه اول شناسنامه",
+          "hintFa": "واضح و بدون برش",
+          "type": "IMAGE",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 8,
+      "isActive": true
+    },
+    {
+      "id": "university_reg",
+      "categoryId": "education",
+      "titleFa": "ثبت‌نام دانشگاه (آزاد، پیام‌نور و علمی‌کاربردی)",
+      "shortTitleFa": "ثبت‌نام دانشگاه",
+      "descriptionFa": "انجام کامل ثبت‌نام بدون کنکور یا با کنکور دانشگاه‌های آزاد، پیام‌نور، غیرانتفاعی و علمی‌کاربردی.",
+      "simpleTipFa": "نام دانشگاه و رشته مورد نظرتان را بنویسید، تمام مراحل اینترنتی را انجام می‌دهیم.",
+      "feeToman": 110000,
+      "baseCostToman": 33000,
+      "turnaroundFa": "۲ ساعت",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": true,
+      "badgeTextFa": null,
+      "accentHex": "#2F80ED",
+      "iconKey": "",
+      "requiredDocs": [
+        "مدرک دیپلم یا کاردانی",
+        "کارت ملی و شناسنامه",
+        "عکس پرسنلی"
+      ],
+      "stepsFa": [
+        "ارسال مدرک قبلی و انتخاب رشته",
+        "تکمیل فرم پذیرش دانشگاه",
+        "تحویل رسید و شماره پرونده"
+      ],
+      "formFields": [
+        {
+          "key": "uni_type",
+          "labelFa": "نوع دانشگاه",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "دانشگاه آزاد",
+            "پیام نور",
+            "علمی کاربردی",
+            "غیرانتفاعی / دولتی"
+          ]
+        },
+        {
+          "key": "major",
+          "labelFa": "رشته و مقطع درخواستی",
+          "hintFa": "مثال: حسابداری - کارشناسی",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "diploma_photo",
+          "labelFa": "تصویر آخرین مدرک تحصیلی",
+          "hintFa": "دیپلم یا کاردانی",
+          "type": "IMAGE",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "personal_photo",
+          "labelFa": "عکس پرسنلی",
+          "hintFa": "واضح",
+          "type": "IMAGE",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 9,
+      "isActive": true
+    },
+    {
+      "id": "uni_course_select",
+      "categoryId": "education",
+      "titleFa": "انتخاب واحد، مهمانی و امور دانشجویی",
+      "shortTitleFa": "انتخاب واحد",
+      "descriptionFa": "کمک در انتخاب واحد ترم جدید، ثبت درخواست مهمانی یا انتقالی و پیگیری وام دانشجویی.",
+      "simpleTipFa": "لیست کد درس‌هایی که می‌خواهید بردارید را بنویسید تا سریع براتون ثبت کنیم.",
+      "feeToman": 55000,
+      "baseCostToman": 17000,
+      "turnaroundFa": "۳۰ تا ۶۰ دقیقه",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#2F80ED",
+      "iconKey": "",
+      "requiredDocs": [
+        "شماره دانشجویی",
+        "لیست کد دروس مورد نظر",
+        "نام دانشگاه و سامانه"
+      ],
+      "stepsFa": [
+        "دریافت لیست دروس",
+        "هماهنگی زمان ورود به سامانه",
+        "ارسال برنامه هفتگی نهایی"
+      ],
+      "formFields": [
+        {
+          "key": "student_id",
+          "labelFa": "شماره دانشجویی",
+          "hintFa": "شماره روی کارت دانشجویی",
+          "type": "NUMBER",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "task_type",
+          "labelFa": "نوع درخواست",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "انتخاب واحد / حذف و اضافه",
+            "درخواست مهمانی یا انتقالی",
+            "ثبت‌نام وام دانشجویی",
+            "درخواست گواهی اشتغال"
+          ]
+        },
+        {
+          "key": "course_notes",
+          "labelFa": "کد دروس یا توضیحات",
+          "hintFa": "با خط جدید جدا کنید",
+          "type": "MULTILINE",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 10,
+      "isActive": true
+    },
+    {
+      "id": "edu_doc_inquiry",
+      "categoryId": "education",
+      "titleFa": "تأییدیه تحصیلی و استعلام ریزنمرات",
+      "shortTitleFa": "استعلام مدارک",
+      "descriptionFa": "دریافت تأییدیه تحصیلی دیپلم و دانشگاهی برای ارائه به اداره کار، دانشگاه یا سازمان‌ها.",
+      "simpleTipFa": "فقط سال فارغ‌التحصیلی و نام مدرسه یا دانشگاه را بنویسید.",
+      "feeToman": 45000,
+      "baseCostToman": 14000,
+      "turnaroundFa": "۳۰ تا ۶۰ دقیقه",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": true,
+      "badgeTextFa": null,
+      "accentHex": "#16C98F",
+      "iconKey": "",
+      "requiredDocs": [
+        "کد ملی و تاریخ تولد",
+        "نام مدرسه/دانشگاه و سال اخذ مدرک"
+      ],
+      "stepsFa": [
+        "تنظیم درخواست تأییدیه",
+        "دریافت کد رهگیری",
+        "ارسال رسید نهایی"
+      ],
+      "formFields": [
+        {
+          "key": "school_name",
+          "labelFa": "نام مدرسه یا دانشگاه و شهر",
+          "hintFa": "مثال: دبیرستان شهید بهشتی - شیراز",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "grad_year",
+          "labelFa": "سال فارغ‌التحصیلی",
+          "hintFa": "مثال: ۱۴۰۰",
+          "type": "NUMBER",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "purpose",
+          "labelFa": "برای چه سازمانی نیاز دارید؟",
+          "hintFa": "مثال: ثبت‌نام دانشگاه / استخدام",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 11,
+      "isActive": true
+    },
+    {
+      "id": "school_mymedu",
+      "categoryId": "education",
+      "titleFa": "ثبت‌نام مدارس (شاهد، نمونه، مای‌مدیو)",
+      "shortTitleFa": "ثبت‌نام مدارس",
+      "descriptionFa": "ثبت‌نام دانش‌آموزان در مدارس شاهد، نمونه دولتی، تیزهوشان و امور سامانه مای‌مدیو.",
+      "simpleTipFa": "پایه تحصیلی فرزندتان و عکس شناسنامه را بفرستید.",
+      "feeToman": 50000,
+      "baseCostToman": 15000,
+      "turnaroundFa": "۱ ساعت",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#2F80ED",
+      "iconKey": "",
+      "requiredDocs": [
+        "کد ملی دانش‌آموز",
+        "سریال شناسنامه",
+        "آدرس و کد پستی"
+      ],
+      "stepsFa": [
+        "بررسی پایه و مدرسه",
+        "ثبت درخواست در سامانه",
+        "ارسال برگه رسید"
+      ],
+      "formFields": [
+        {
+          "key": "student_national",
+          "labelFa": "کد ملی دانش‌آموز",
+          "hintFa": "۱۰ رقم",
+          "type": "NATIONAL_CODE",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "grade",
+          "labelFa": "پایه تحصیلی",
+          "hintFa": "مثال: هفتم / دهم تجربی",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "postal_code",
+          "labelFa": "کد پستی محل سکونت",
+          "hintFa": "۱۰ رقم",
+          "type": "NUMBER",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "id_doc",
+          "labelFa": "تصویر شناسنامه دانش‌آموز",
+          "hintFa": "واضح",
+          "type": "IMAGE",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 12,
+      "isActive": true
+    },
+    {
+      "id": "school_books",
+      "categoryId": "education",
+      "titleFa": "سفارش کتب درسی تمام پایه‌ها",
+      "shortTitleFa": "کتاب درسی",
+      "descriptionFa": "ثبت سفارش کتاب‌های درسی ابتدایی، متوسطه اول و دوم و تحویل برگه تاییدیه سفارش.",
+      "simpleTipFa": "کد ملی و سریال شناسنامه دانش‌آموز برای سفارش کتاب کافی است.",
+      "feeToman": 40000,
+      "baseCostToman": 12000,
+      "turnaroundFa": "۳۰ دقیقه",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#16C98F",
+      "iconKey": "",
+      "requiredDocs": [
+        "کد ملی دانش‌آموز",
+        "سریال شناسنامه"
+      ],
+      "stepsFa": [
+        "بررسی پایه تحصیلی",
+        "ثبت سفارش کتاب‌ها",
+        "ارسال رسید سفارش"
+      ],
+      "formFields": [
+        {
+          "key": "student_national",
+          "labelFa": "کد ملی دانش‌آموز",
+          "hintFa": "۱۰ رقم",
+          "type": "NATIONAL_CODE",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "serial",
+          "labelFa": "شماره سریال ۶ رقمی شناسنامه",
+          "hintFa": "درج‌شده بالای صفحه اول شناسنامه",
+          "type": "NUMBER",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "grade",
+          "labelFa": "پایه تحصیلی",
+          "hintFa": "مثال: چهارم ابتدایی",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 13,
+      "isActive": true
+    },
+    {
+      "id": "thesis_typing",
+      "categoryId": "education",
+      "titleFa": "تایپ، صفحه‌آرایی و ویرایش پایان‌نامه",
+      "shortTitleFa": "پایان‌نامه",
+      "descriptionFa": "ویراستاری تخصصی، فرمول‌نویسی، فهرست خودکار و تنظیم پایان‌نامه طبق شیوه‌نامه دانشگاه.",
+      "simpleTipFa": "تعداد تقریبی صفحات را بنویسید و اگر فایل اولیه یا عکس دارید پیوست کنید.",
+      "feeToman": 180000,
+      "baseCostToman": 54000,
+      "turnaroundFa": "۲۴ تا ۴۸ ساعت",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": "دورکاری",
+      "accentHex": "#7C4DFF",
+      "iconKey": "",
+      "requiredDocs": [
+        "فایل یا تصویر دست‌نویس",
+        "شیوه‌نامه دانشگاه"
+      ],
+      "stepsFa": [
+        "بررسی حجم کار",
+        "صفحه‌آرایی و ویراستاری",
+        "ارسال Word و PDF نهایی"
+      ],
+      "formFields": [
+        {
+          "key": "pages",
+          "labelFa": "تعداد تقریبی صفحات",
+          "hintFa": "مثال: ۸۰ صفحه",
+          "type": "NUMBER",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "details",
+          "labelFa": "نام دانشگاه و نوع ویرایش",
+          "hintFa": "فهرست‌سازی، منابع، فرمول...",
+          "type": "MULTILINE",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "sample_photo",
+          "labelFa": "تصویر نمونه یا شیوه‌نامه",
+          "hintFa": "اختیاری",
+          "type": "IMAGE",
+          "required": false,
+          "options": []
+        }
+      ],
+      "sortOrder": 14,
+      "isActive": true
+    },
+    {
+      "id": "sana_reg",
+      "categoryId": "judicial",
+      "titleFa": "راهنمایی ثبت‌نام و احراز هویت ثنا",
+      "shortTitleFa": "سامانه ثنا",
+      "descriptionFa": "راهنمای کامل ثبت‌نام و احراز هویت غیرحضوری در سامانه ثنا (عدل ایران) برای اشخاص حقیقی.",
+      "simpleTipFa": "شماره موبایل حتماً باید به نام خودتان باشد تا کد تأیید دریافت شود.",
+      "feeToman": 55000,
+      "baseCostToman": 17000,
+      "turnaroundFa": "۳۰ تا ۶۰ دقیقه",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": "دورکاری",
+      "accentHex": "#6C5CE7",
+      "iconKey": "",
+      "requiredDocs": [
+        "کارت ملی هوشمند",
+        "شماره موبایل به نام شخص",
+        "کد پستی محل سکونت"
+      ],
+      "stepsFa": [
+        "بررسی اطلاعات هویتی",
+        "تنظیم و راهنمایی ثبت‌نام ثنا",
+        "تحویل راهنمای فعال‌سازی نهایی"
+      ],
+      "formFields": [
+        {
+          "key": "mobile_owner",
+          "labelFa": "آیا سیم‌کارت به نام خودتان است؟",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "بله به نام خودم است",
+            "خیر"
+          ]
+        },
+        {
+          "key": "postal_code",
+          "labelFa": "کد پستی ۱۰ رقمی",
+          "hintFa": "مثال: ۱۴۵۶۷۸۹۰۱۲",
+          "type": "NUMBER",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "birth_date",
+          "labelFa": "تاریخ تولد",
+          "hintFa": "مثال: ۱۳۷۰/۰۲/۰۱",
+          "type": "DATE",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 15,
+      "isActive": true
+    },
+    {
+      "id": "sana_notice",
+      "categoryId": "judicial",
+      "titleFa": "دریافت و آماده‌سازی چاپ ابلاغیه قضایی",
+      "shortTitleFa": "ابلاغیه قضایی",
+      "descriptionFa": "راهنمایی مشاهده، دانلود PDF ابلاغیه‌های جدید عدل ایران و خلاصه‌سازی نکات مهم آن.",
+      "simpleTipFa": "بدون رمز دوم بانکی — فقط راهنمای دریافت فایل ابلاغیه خود را بگیرید.",
+      "feeToman": 30000,
+      "baseCostToman": 9000,
+      "turnaroundFa": "۲۰ دقیقه",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#6C5CE7",
+      "iconKey": "",
+      "requiredDocs": [
+        "نام و تاریخ ابلاغیه",
+        "توضیح کوتاه درخواست"
+      ],
+      "stepsFa": [
+        "ارسال شرح درخواست",
+        "بررسی و ارائه راهنما",
+        "تحویل فایل منظم و خوانا"
+      ],
+      "formFields": [
+        {
+          "key": "notice_type",
+          "labelFa": "نوع ابلاغیه یا پرونده",
+          "hintFa": "مثال: حقوقی / شورای حل اختلاف",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "notes",
+          "labelFa": "توضیح کوتاه",
+          "hintFa": "رمز شخصی یا اطلاعات محرمانه ننویسید",
+          "type": "MULTILINE",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 16,
+      "isActive": true
+    },
+    {
+      "id": "sana_reset",
+      "categoryId": "judicial",
+      "titleFa": "راهنمای بازیابی رمز ثنا و سخا",
+      "shortTitleFa": "بازیابی رمز ثنا",
+      "descriptionFa": "کمک به بازیابی رمز فراموش‌شده و تغییر شماره موبایل ثبت‌شده در سامانه‌های ثنا و سخا.",
+      "simpleTipFa": "اگر رمز ثنا یا سخا یادتان رفته، همینجا مشخصات اولیه را ثبت کنید.",
+      "feeToman": 35000,
+      "baseCostToman": 11000,
+      "turnaroundFa": "۲۰ دقیقه",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#6C5CE7",
+      "iconKey": "",
+      "requiredDocs": [
+        "نوع سامانه (ثنا/سخا)",
+        "کد ملی"
+      ],
+      "stepsFa": [
+        "انتخاب سامانه",
+        "ارسال راهنمای دقیق بازیابی",
+        "تأیید فعال شدن حساب"
+      ],
+      "formFields": [
+        {
+          "key": "system_name",
+          "labelFa": "کدام سامانه؟",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "سامانه ثنا",
+            "سامانه سخا",
+            "هر دو"
+          ]
+        },
+        {
+          "key": "issue",
+          "labelFa": "مشکل فعلی شما چیست؟",
+          "hintFa": "فراموشی رمز / تغییر شماره",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 17,
+      "isActive": true
+    },
+    {
+      "id": "case_followup",
+      "categoryId": "judicial",
+      "titleFa": "مشاوره پیگیری وضعیت پرونده در عدل ایران",
+      "shortTitleFa": "پیگیری پرونده",
+      "descriptionFa": "توضیح مراحل فعلی پرونده، نگارش لایحه پیگیری ساده و تنظیم چک‌لیست اقدامات بعدی.",
+      "simpleTipFa": "موضوع پرونده را ساده توضیح دهید تا مراحل پیگیری را برایتان بنویسیم.",
+      "feeToman": 45000,
+      "baseCostToman": 14000,
+      "turnaroundFa": "۱ ساعت",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#6C5CE7",
+      "iconKey": "",
+      "requiredDocs": [
+        "موضوع کلی پرونده",
+        "نام شهر یا شعبه"
+      ],
+      "stepsFa": [
+        "بررسی توضیحات",
+        "تنظیم گزارش پیگیری",
+        "ارسال راهنمای اقدام"
+      ],
+      "formFields": [
+        {
+          "key": "branch",
+          "labelFa": "شهر و نام شعبه",
+          "hintFa": "مثال: مجتمع قضایی شهید بهشتی",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "summary",
+          "labelFa": "شرح ساده موضوع",
+          "hintFa": "توضیح کوتاه",
+          "type": "MULTILINE",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 18,
+      "isActive": true
+    },
+    {
+      "id": "petition_draft",
+      "categoryId": "judicial",
+      "titleFa": "تنظیم متن دادخواست، شکواییه و اظهارنامه",
+      "shortTitleFa": "تنظیم دادخواست",
+      "descriptionFa": "تایپ و نگارش ساختارمند متن شکواییه، اظهارنامه و لایحه اداری آماده ارائه به دفتر خدمات.",
+      "simpleTipFa": "ماجرا را به زبان ساده خودتان بنویسید؛ ما آن را به زبان رسمی و مرتب می‌نویسیم.",
+      "feeToman": 120000,
+      "baseCostToman": 36000,
+      "turnaroundFa": "۲ تا ۶ ساعت",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": "دورکاری",
+      "accentHex": "#6C5CE7",
+      "iconKey": "",
+      "requiredDocs": [
+        "شرح کامل موضوع",
+        "مدارک پشتیبان (اختیاری)"
+      ],
+      "stepsFa": [
+        "ارسال شرح ماجرا",
+        "نگارش متن رسمی و استاندارد",
+        "تحویل فایل Word و PDF"
+      ],
+      "formFields": [
+        {
+          "key": "doc_type",
+          "labelFa": "نوع متن",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "اظهارنامه",
+            "شکواییه",
+            "دادخواست",
+            "لایحه دفاعیه",
+            "استشهادیه"
+          ]
+        },
+        {
+          "key": "story",
+          "labelFa": "توضیح کامل موضوع به زبان ساده",
+          "hintFa": "هر جزئیاتی که مهم است بنویسید",
+          "type": "MULTILINE",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "evidence_img",
+          "labelFa": "تصویر مدارک یا قرارداد مرتبط",
+          "hintFa": "اختیاری",
+          "type": "IMAGE",
+          "required": false,
+          "options": []
+        }
+      ],
+      "sortOrder": 19,
+      "isActive": true
+    },
+    {
+      "id": "subsidy_protest",
+      "categoryId": "identity",
+      "titleFa": "ثبت و پیگیری اعتراض به دهک‌بندی یارانه",
+      "shortTitleFa": "اعتراض دهک یارانه",
+      "descriptionFa": "بررسی وضعیت دهک خانوار و تنظیم درخواست اعتراض به قطع یا تغییر دهک یارانه معیشتی.",
+      "simpleTipFa": "کد ملی سرپرست خانوار را بفرستید تا راهنما و ثبت درخواست انجام شود.",
+      "feeToman": 40000,
+      "baseCostToman": 12000,
+      "turnaroundFa": "۱ ساعت",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": true,
+      "badgeTextFa": null,
+      "accentHex": "#00A8E8",
+      "iconKey": "",
+      "requiredDocs": [
+        "کد ملی سرپرست خانوار",
+        "شماره موبایل به نام سرپرست"
+      ],
+      "stepsFa": [
+        "بررسی دهک فعلی",
+        "تنظیم درخواست اعتراض",
+        "ارسال رسید و کد رهگیری"
+      ],
+      "formFields": [
+        {
+          "key": "head_national",
+          "labelFa": "کد ملی سرپرست خانوار",
+          "hintFa": "۱۰ رقم",
+          "type": "NATIONAL_CODE",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "current_decile",
+          "labelFa": "دهک فعلی (اگر می‌دانید)",
+          "hintFa": "عدد ۱ تا ۱۰",
+          "type": "NUMBER",
+          "required": false,
+          "options": []
+        },
+        {
+          "key": "reason",
+          "labelFa": "دلیل اعتراض",
+          "hintFa": "توضیح کوتاه درباره وضعیت درآمد خانوار",
+          "type": "MULTILINE",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 20,
+      "isActive": true
+    },
+    {
+      "id": "subsidy_split",
+      "categoryId": "identity",
+      "titleFa": "جدا کردن یارانه و ثبت‌نام یارانه جدید",
+      "shortTitleFa": "تفکیک یارانه",
+      "descriptionFa": "راهنمایی و تنظیم درخواست تفکیک یارانه پس از ازدواج یا ثبت‌نام نوزاد جدید.",
+      "simpleTipFa": "عکس شناسنامه اعضای جدید خانوار را انتخاب کنید.",
+      "feeToman": 50000,
+      "baseCostToman": 15000,
+      "turnaroundFa": "۱ ساعت",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#00A8E8",
+      "iconKey": "",
+      "requiredDocs": [
+        "تصویر شناسنامه سرپرست",
+        "کد ملی اعضای خانوار"
+      ],
+      "stepsFa": [
+        "ارسال مشخصات اعضای خانوار",
+        "تکمیل فرم درخواست",
+        "تحویل برگه پیگیری"
+      ],
+      "formFields": [
+        {
+          "key": "split_type",
+          "labelFa": "نوع درخواست",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "جدا کردن پس از ازدواج",
+            "اضافه کردن نوزاد",
+            "تغییر سرپرست خانوار"
+          ]
+        },
+        {
+          "key": "member_count",
+          "labelFa": "تعداد اعضای جدید خانوار",
+          "hintFa": "مثال: ۲",
+          "type": "NUMBER",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "doc_img",
+          "labelFa": "تصویر سند ازدواج یا شناسنامه",
+          "hintFa": "واضح",
+          "type": "IMAGE",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 21,
+      "isActive": true
+    },
+    {
+      "id": "kalabarg",
+      "categoryId": "identity",
+      "titleFa": "پیگیری وضعیت کالابرگ الکترونیکی و سهام عدالت",
+      "shortTitleFa": "کالابرگ و سهام",
+      "descriptionFa": "بررسی مانده اعتبار کالابرگ، فروشگاه‌های طرف قرارداد و راهنمای مشاهده سود سهام عدالت.",
+      "simpleTipFa": "موضوع مورد نظرتان را انتخاب کنید تا گزارش کامل برایتان بفرستیم.",
+      "feeToman": 25000,
+      "baseCostToman": 8000,
+      "turnaroundFa": "۲۰ دقیقه",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#00A8E8",
+      "iconKey": "",
+      "requiredDocs": [
+        "کد ملی",
+        "انتخاب نوع استعلام"
+      ],
+      "stepsFa": [
+        "انتخاب موضوع",
+        "بررسی وضعیت",
+        "ارسال گزارش ساده"
+      ],
+      "formFields": [
+        {
+          "key": "query_type",
+          "labelFa": "چه استعلامی می‌خواهید؟",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "کالابرگ الکترونیکی",
+            "سهام عدالت",
+            "هر دو"
+          ]
+        },
+        {
+          "key": "national",
+          "labelFa": "کد ملی متقاضی",
+          "hintFa": "۱۰ رقم",
+          "type": "NATIONAL_CODE",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 22,
+      "isActive": true
+    },
+    {
+      "id": "id_passport_track",
+      "categoryId": "identity",
+      "titleFa": "پیگیری صدور کارت ملی هوشمند و گذرنامه",
+      "shortTitleFa": "کارت ملی و گذرنامه",
+      "descriptionFa": "پیگیری وضعیت چاپ کارت ملی هوشمند، صدور گذرنامه و بررسی کد رهگیری پستی.",
+      "simpleTipFa": "کد رهگیری که روی رسید قبلی دارید را بنویسید.",
+      "feeToman": 25000,
+      "baseCostToman": 8000,
+      "turnaroundFa": "۱۵ دقیقه",
+      "estimatedMinutes": 30,
+      "isRemote": false,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#00A8E8",
+      "iconKey": "",
+      "requiredDocs": [
+        "کد رهگیری رسید",
+        "کد ملی"
+      ],
+      "stepsFa": [
+        "ثبت کد رهگیری",
+        "بررسی وضعیت صدور",
+        "ارسال نتیجه"
+      ],
+      "formFields": [
+        {
+          "key": "doc_kind",
+          "labelFa": "کدام مدرک؟",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "کارت ملی هوشمند",
+            "گذرنامه",
+            "کارت پایان خدمت"
+          ]
+        },
+        {
+          "key": "tracking",
+          "labelFa": "کد رهگیری رسید (اگر دارید)",
+          "hintFa": "روی قبض ثبت‌نام",
+          "type": "NUMBER",
+          "required": false,
+          "options": []
+        },
+        {
+          "key": "receipt_img",
+          "labelFa": "عکس رسید قبلی",
+          "hintFa": "اختیاری",
+          "type": "IMAGE",
+          "required": false,
+          "options": []
+        }
+      ],
+      "sortOrder": 23,
+      "isActive": true
+    },
+    {
+      "id": "postal_amlak",
+      "categoryId": "identity",
+      "titleFa": "تنظیم کد پستی و ثبت املاک و اسکان",
+      "shortTitleFa": "املاک و کد پستی",
+      "descriptionFa": "دریافت گواهی کد پستی ۱۰ رقمی و راهنمای ثبت محل سکونت در سامانه املاک و اسکان.",
+      "simpleTipFa": "آدرس کامل منزلتان را بنویسید تا کد پستی و گواهی نشانی را آماده کنیم.",
+      "feeToman": 40000,
+      "baseCostToman": 12000,
+      "turnaroundFa": "۳۰ دقیقه",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#00A8E8",
+      "iconKey": "",
+      "requiredDocs": [
+        "آدرس دقیق و پلاک",
+        "کد پستی (اگر دارید)",
+        "مالک یا مستأجر بودن"
+      ],
+      "stepsFa": [
+        "ثبت آدرس و کد پستی",
+        "تنظیم راهنما و فایل گواهی",
+        "ارسال نتیجه"
+      ],
+      "formFields": [
+        {
+          "key": "tenure",
+          "labelFa": "وضعیت سکونت",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "مالک",
+            "مستأجر"
+          ]
+        },
+        {
+          "key": "postal",
+          "labelFa": "کد پستی ۱۰ رقمی",
+          "hintFa": "در صورت داشتن",
+          "type": "NUMBER",
+          "required": false,
+          "options": []
+        },
+        {
+          "key": "address",
+          "labelFa": "آدرس کامل و پلاک و واحد",
+          "hintFa": "خیابان، کوچه، پلاک، واحد",
+          "type": "MULTILINE",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 24,
+      "isActive": true
+    },
+    {
+      "id": "sayadi_check",
+      "categoryId": "financial",
+      "titleFa": "مشاوره و راهنمای ثبت و استعلام چک صیادی",
+      "shortTitleFa": "چک صیادی",
+      "descriptionFa": "راهنمای گام‌به‌گام ثبت، تأیید، انتقال و استعلام وضعیت رنگ چک صیادی (بدون دریافت رمز بانکی).",
+      "simpleTipFa": "فقط شناسه ۱۶ رقمی بالای چک را بنویسید؛ هرگز رمز بانکی ننویسید.",
+      "feeToman": 30000,
+      "baseCostToman": 9000,
+      "turnaroundFa": "۱۵ دقیقه",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": "دورکاری",
+      "accentHex": "#16C98F",
+      "iconKey": "",
+      "requiredDocs": [
+        "شناسه ۱۶ رقمی صیادی"
+      ],
+      "stepsFa": [
+        "دریافت شناسه چک",
+        "ارائه راهنمای ثبت یا استعلام",
+        "تأیید و ارسال خلاصه"
+      ],
+      "formFields": [
+        {
+          "key": "action",
+          "labelFa": "چه کاری می‌خواهید؟",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "استعلام اعتبار چک",
+            "راهنمای ثبت چک",
+            "راهنمای تأیید یا رد چک"
+          ]
+        },
+        {
+          "key": "sayad_id",
+          "labelFa": "شناسه ۱۶ رقمی صیادی",
+          "hintFa": "درج‌شده بالای برگه چک",
+          "type": "NUMBER",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 25,
+      "isActive": true
+    },
+    {
+      "id": "marriage_loan",
+      "categoryId": "financial",
+      "titleFa": "چک‌لیست و مشاوره ثبت‌نام وام ازدواج و فرزندآوری",
+      "shortTitleFa": "وام ازدواج و فرزند",
+      "descriptionFa": "بررسی مدارک، راهنمای انتخاب بانک و آماده‌سازی کامل مراحل ثبت‌نام تسهیلات ازدواج و فرزندآوری.",
+      "simpleTipFa": "نوع وام و شهر خود را بنویسید تا چک‌لیست ساده و دقیق بگیرید.",
+      "feeToman": 65000,
+      "baseCostToman": 20000,
+      "turnaroundFa": "۱ ساعت",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": true,
+      "badgeTextFa": "جدید",
+      "accentHex": "#16C98F",
+      "iconKey": "",
+      "requiredDocs": [
+        "تاریخ عقد یا تولد فرزند",
+        "شهر و بانک پیشنهادی"
+      ],
+      "stepsFa": [
+        "ارسال اطلاعات اولیه",
+        "بررسی شرایط و بانک‌های فعال",
+        "ارسال راهنمای کامل اقدام"
+      ],
+      "formFields": [
+        {
+          "key": "loan_type",
+          "labelFa": "نوع وام",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "وام ازدواج",
+            "وام فرزندآوری",
+            "هر دو"
+          ]
+        },
+        {
+          "key": "event_date",
+          "labelFa": "تاریخ عقد یا تولد فرزند",
+          "hintFa": "مثال: ۱۴۰۴/۰۶/۱۲",
+          "type": "DATE",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "city",
+          "labelFa": "شهر و بانک پیشنهادی",
+          "hintFa": "مثال: تهران - بانک ملی / مهر ایران",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 26,
+      "isActive": true
+    },
+    {
+      "id": "housing_loan",
+      "categoryId": "financial",
+      "titleFa": "مشاوره و آماده‌سازی مدارک وام ودیعه مسکن",
+      "shortTitleFa": "وام ودیعه مسکن",
+      "descriptionFa": "راهنمایی شرایط ثبت‌نام، داشتن کد رهگیری اجاره‌نامه و آماده‌سازی فایل مدارک برای دریافت وام ودیعه.",
+      "simpleTipFa": "اجاره‌نامه کد رهگیری‌دار را بررسی و چک‌لیست کامل را ارسال می‌کنیم.",
+      "feeToman": 60000,
+      "baseCostToman": 18000,
+      "turnaroundFa": "۱ تا ۲ ساعت",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#16C98F",
+      "iconKey": "",
+      "requiredDocs": [
+        "تصویر اجاره‌نامه",
+        "شهر محل سکونت"
+      ],
+      "stepsFa": [
+        "بررسی اجاره‌نامه",
+        "اعلام شرایط واجد شدن",
+        "ارسال راهنمای کامل"
+      ],
+      "formFields": [
+        {
+          "key": "city",
+          "labelFa": "شهر محل سکونت",
+          "hintFa": "مثال: کرج",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "has_code",
+          "labelFa": "آیا اجاره‌نامه کد رهگیری دارد؟",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "بله دارد",
+            "خیر هنوز ندارم"
+          ]
+        },
+        {
+          "key": "lease_img",
+          "labelFa": "تصویر صفحه اول اجاره‌نامه",
+          "hintFa": "اختیاری",
+          "type": "IMAGE",
+          "required": false,
+          "options": []
+        }
+      ],
+      "sortOrder": 27,
+      "isActive": true
+    },
+    {
+      "id": "sejam_bourse",
+      "categoryId": "financial",
+      "titleFa": "راهنمایی ثبت‌نام سجام و دریافت کد بورسی",
+      "shortTitleFa": "سجام و بورس",
+      "descriptionFa": "مشاوره گام‌به‌گام ثبت‌نام در سامانه سجام، احراز هویت و انتخاب کارگزاری مناسب.",
+      "simpleTipFa": "در ۱۵ دقیقه نقشه راه کامل ثبت‌نام سجام و بورس را بگیرید.",
+      "feeToman": 45000,
+      "baseCostToman": 14000,
+      "turnaroundFa": "۳۰ دقیقه",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#16C98F",
+      "iconKey": "",
+      "requiredDocs": [
+        "کد ملی",
+        "شماره شبای بانکی (فقط برای یادآوری هنگام ثبت)"
+      ],
+      "stepsFa": [
+        "ارسال درخواست",
+        "تهیه چک‌لیست مدارک",
+        "تحویل راهنمای گام‌به‌گام"
+      ],
+      "formFields": [
+        {
+          "key": "status",
+          "labelFa": "وضعیت فعلی شما",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "ثبت‌نام جدید سجام",
+            "تکمیل احراز هویت",
+            "ویرایش اطلاعات سجام"
+          ]
+        },
+        {
+          "key": "note",
+          "labelFa": "توضیح کوتاه",
+          "hintFa": "مثال: قبلاً شروع کرده‌ام ولی گیر کرده‌ام",
+          "type": "TEXT",
+          "required": false,
+          "options": []
+        }
+      ],
+      "sortOrder": 28,
+      "isActive": true
+    },
+    {
+      "id": "bills_summary",
+      "categoryId": "financial",
+      "titleFa": "گزارش تجمیعی قبوض آب، برق، گاز و تلفن",
+      "shortTitleFa": "گزارش قبوض",
+      "descriptionFa": "جمع‌آوری و دسته‌بندی صورت‌حساب قبوض خانوار یا شرکت در یک فایل PDF منظم برای بایگانی.",
+      "simpleTipFa": "شناسه قبض‌ها را بنویسید یا عکس قبض کاغذی را ارسال کنید.",
+      "feeToman": 20000,
+      "baseCostToman": 6000,
+      "turnaroundFa": "۱۵ دقیقه",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#16C98F",
+      "iconKey": "",
+      "requiredDocs": [
+        "شناسه قبض یا تصویر قبض"
+      ],
+      "stepsFa": [
+        "ارسال شناسه‌ها",
+        "جمع‌آوری و جداسازی مبالغ",
+        "تحویل جدول PDF"
+      ],
+      "formFields": [
+        {
+          "key": "bill_ids",
+          "labelFa": "شناسه‌های قبض یا شماره خط",
+          "hintFa": "با خط جدید جدا کنید",
+          "type": "MULTILINE",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "bill_photo",
+          "labelFa": "عکس قبض کاغذی (اختیاری)",
+          "hintFa": "از گالری انتخاب کنید",
+          "type": "IMAGE",
+          "required": false,
+          "options": []
+        }
+      ],
+      "sortOrder": 29,
+      "isActive": true
+    },
+    {
+      "id": "insurance_history",
+      "categoryId": "insurance",
+      "titleFa": "استعلام و تحلیل سوابق بیمه تأمین اجتماعی",
+      "shortTitleFa": "سوابق بیمه",
+      "descriptionFa": "گزارش کامل سوابق بیمه‌پردازی، محاسبه مدت باقی‌مانده تا بازنشستگی و راهنمای اعتراض به کسری سابقه.",
+      "simpleTipFa": "کد ملی و نام آخرین کارفرما را بنویسید تا گزارش سابقه بررسی شود.",
+      "feeToman": 40000,
+      "baseCostToman": 12000,
+      "turnaroundFa": "۳۰ دقیقه",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": true,
+      "badgeTextFa": null,
+      "accentHex": "#0984E3",
+      "iconKey": "",
+      "requiredDocs": [
+        "کد ملی",
+        "شماره تماس به نام بیمه‌شده"
+      ],
+      "stepsFa": [
+        "بررسی درخواست",
+        "تحلیل سوابق بیمه",
+        "ارسال گزارش و راهنما"
+      ],
+      "formFields": [
+        {
+          "key": "ins_type",
+          "labelFa": "نوع بیمه",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "تأمین اجتماعی",
+            "خدمات درمانی",
+            "کشوری / نیروهای مسلح",
+            "سایر"
+          ]
+        },
+        {
+          "key": "goal",
+          "labelFa": "هدف شما از استعلام چیست؟",
+          "hintFa": "مثال: محاسبه بازنشستگی / ارائه به بانک",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 30,
+      "isActive": true
+    },
+    {
+      "id": "retired_slip",
+      "categoryId": "insurance",
+      "titleFa": "دریافت و آماده‌سازی چاپ فیش حقوقی بازنشستگان",
+      "shortTitleFa": "فیش بازنشستگان",
+      "descriptionFa": "آماده‌سازی فایل PDF فیش حقوقی و حکم بازنشستگی تأمین اجتماعی و کشوری آماده چاپ.",
+      "simpleTipFa": "نام صندوق و ماه مورد نظر را بنویسید؛ فایل خوانا و آماده چاپ را برایتان می‌فرستیم.",
+      "feeToman": 25000,
+      "baseCostToman": 8000,
+      "turnaroundFa": "۱۵ دقیقه",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#0984E3",
+      "iconKey": "",
+      "requiredDocs": [
+        "نام صندوق بازنشستگی",
+        "ماه و سال مورد نظر"
+      ],
+      "stepsFa": [
+        "انتخاب صندوق و ماه",
+        "آماده‌سازی فایل فیش",
+        "ارسال PDF خوانا"
+      ],
+      "formFields": [
+        {
+          "key": "fund",
+          "labelFa": "صندوق بازنشستگی",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "تأمین اجتماعی",
+            "کشوری",
+            "نیروهای مسلح"
+          ]
+        },
+        {
+          "key": "month",
+          "labelFa": "ماه و سال فیش",
+          "hintFa": "مثال: دی ۱۴۰۵",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 31,
+      "isActive": true
+    },
+    {
+      "id": "car_insurance_compare",
+      "categoryId": "insurance",
+      "titleFa": "مقایسه و مشاوره بیمه شخص ثالث و بدنه",
+      "shortTitleFa": "بیمه خودرو",
+      "descriptionFa": "مقایسه رایگان و شفاف قیمت شرکت‌های مختلف بیمه با محاسبه تخفیف عدم خسارت خودروی شما.",
+      "simpleTipFa": "عکس بیمه‌نامه سال قبل را بفرستید تا بهترین قیمت را مقایسه کنیم.",
+      "feeToman": 0,
+      "baseCostToman": 0,
+      "turnaroundFa": "۳۰ دقیقه",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": "مشاوره رایگان",
+      "accentHex": "#16C98F",
+      "iconKey": "",
+      "requiredDocs": [
+        "عکس بیمه‌نامه قبلی",
+        "کارت خودرو"
+      ],
+      "stepsFa": [
+        "دریافت تصویر بیمه‌نامه قبلی",
+        "ارسال جدول مقایسه قیمت‌ها",
+        "انتخاب بهترین بیمه توسط شما"
+      ],
+      "formFields": [
+        {
+          "key": "ins_kind",
+          "labelFa": "نوع بیمه",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "شخص ثالث",
+            "بیمه بدنه",
+            "هر دو"
+          ]
+        },
+        {
+          "key": "old_policy",
+          "labelFa": "عکس بیمه‌نامه قبلی",
+          "hintFa": "خوانا و کامل",
+          "type": "IMAGE",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 32,
+      "isActive": true
+    },
+    {
+      "id": "health_ins",
+      "categoryId": "insurance",
+      "titleFa": "تمدید و مشاوره بیمه سلامت و افراد تحت تکفل",
+      "shortTitleFa": "بیمه سلامت",
+      "descriptionFa": "راهنمایی تمدید اعتبار بیمه سلامت، تغییر صندوق و اضافه کردن همسر یا فرزندان.",
+      "simpleTipFa": "تعداد اعضای خانواده و شهر سکونت را مشخص کنید.",
+      "feeToman": 35000,
+      "baseCostToman": 11000,
+      "turnaroundFa": "۱ ساعت",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#0984E3",
+      "iconKey": "",
+      "requiredDocs": [
+        "عکس صفحه اول شناسنامه",
+        "کد ملی افراد تحت تکفل"
+      ],
+      "stepsFa": [
+        "ارسال مشخصات",
+        "تهیه چک‌لیست اقدام",
+        "ارسال راهنمای نهایی"
+      ],
+      "formFields": [
+        {
+          "key": "action",
+          "labelFa": "نوع درخواست",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "ثبت‌نام جدید",
+            "تمدید اعتبار",
+            "افزودن عضو جدید"
+          ]
+        },
+        {
+          "key": "members",
+          "labelFa": "تعداد افراد تحت تکفل",
+          "hintFa": "عدد",
+          "type": "NUMBER",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 33,
+      "isActive": true
+    },
+    {
+      "id": "self_employed_ins",
+      "categoryId": "insurance",
+      "titleFa": "راهنمای بیمه خویش‌فرما و مشاغل آزاد",
+      "shortTitleFa": "بیمه خویش‌فرما",
+      "descriptionFa": "بررسی نرخ‌های ۱۲، ۱۴ و ۱۸ درصد بیمه مشاغل آزاد و زنان خانه‌دار و راهنمای ثبت قرارداد.",
+      "simpleTipFa": "بهترین نرخ بیمه برای آینده خودتان را با مشاوره ساده ما انتخاب کنید.",
+      "feeToman": 50000,
+      "baseCostToman": 15000,
+      "turnaroundFa": "۱ ساعت",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#0984E3",
+      "iconKey": "",
+      "requiredDocs": [
+        "سن متقاضی",
+        "نوع نرخ مدنظر"
+      ],
+      "stepsFa": [
+        "بررسی سن و سابقه",
+        "مقایسه نرخ‌ها و مبالغ",
+        "ارسال فایل راهنمای ثبت"
+      ],
+      "formFields": [
+        {
+          "key": "plan",
+          "labelFa": "گروه بیمه",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "مشاغل آزاد ۱۲٪",
+            "مشاغل آزاد ۱۴٪",
+            "مشاغل آزاد ۱۸٪",
+            "بیمه زنان خانه‌دار"
+          ]
+        },
+        {
+          "key": "age",
+          "labelFa": "سن شما",
+          "hintFa": "مثال: ۳۲",
+          "type": "NUMBER",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 34,
+      "isActive": true
+    },
+    {
+      "id": "tax_code",
+      "categoryId": "tax",
+      "titleFa": "تشکیل پرونده مالیاتی و دریافت کد اقتصادی",
+      "shortTitleFa": "کد اقتصادی",
+      "descriptionFa": "آماده‌سازی اطلاعات ثبت‌نام پرونده مالیاتی مشاغل، کد ۱۰ رقمی و اتصال کارتخوان یا درگاه پرداخت.",
+      "simpleTipFa": "نوع شغل و عکس جواز یا اجاره‌نامه مغازه را بفرستید.",
+      "feeToman": 160000,
+      "baseCostToman": 48000,
+      "turnaroundFa": "۱ تا ۲ روز کاری",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": "دورکاری",
+      "accentHex": "#00B894",
+      "iconKey": "",
+      "requiredDocs": [
+        "کد پستی محل کار",
+        "نوع فعالیت شغلی",
+        "عکس کارت ملی"
+      ],
+      "stepsFa": [
+        "دریافت اطلاعات کسب‌وکار",
+        "آماده‌سازی پرونده",
+        "ارسال راهنمای نهایی و پیگیری"
+      ],
+      "formFields": [
+        {
+          "key": "job_title",
+          "labelFa": "عنوان دقیق شغل",
+          "hintFa": "مثال: سوپرمارکت / فروشگاه آنلاین پوشاک",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "work_postal",
+          "labelFa": "کد پستی محل کسب",
+          "hintFa": "۱۰ رقم",
+          "type": "NUMBER",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "license_img",
+          "labelFa": "تصویر جواز یا اجاره‌نامه",
+          "hintFa": "اختیاری",
+          "type": "IMAGE",
+          "required": false,
+          "options": []
+        }
+      ],
+      "sortOrder": 35,
+      "isActive": true
+    },
+    {
+      "id": "tax_consult",
+      "categoryId": "tax",
+      "titleFa": "مشاوره تنظیم اظهارنامه مالیاتی مشاغل",
+      "shortTitleFa": "اظهارنامه مالیاتی",
+      "descriptionFa": "بررسی اسناد درآمد و هزینه، جمع‌بندی سالانه و آماده‌سازی فایل جدول جهت تنظیم اظهارنامه مشاغل.",
+      "simpleTipFa": "اگر مغازه‌دار یا فریلنسر هستید، خلاصه فاکتورها را ارسال کنید.",
+      "feeToman": 190000,
+      "baseCostToman": 57000,
+      "turnaroundFa": "۲۴ تا ۴۸ ساعت",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#00B894",
+      "iconKey": "",
+      "requiredDocs": [
+        "خلاصه درآمد/هزینه",
+        "نوع کسب‌وکار"
+      ],
+      "stepsFa": [
+        "تحلیل اسناد",
+        "تهیه جدول و پیش‌نویس",
+        "ارائه مشاوره ارسال"
+      ],
+      "formFields": [
+        {
+          "key": "business_type",
+          "labelFa": "حقیقی یا حقوقی؟",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "شخص حقیقی / مغازه",
+            "شخص حقوقی / شرکت"
+          ]
+        },
+        {
+          "key": "summary",
+          "labelFa": "شرح فعالیت و بازه مالی",
+          "hintFa": "مثال: عملکرد سال ۱۴۰۴",
+          "type": "MULTILINE",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 36,
+      "isActive": true
+    },
+    {
+      "id": "tax_debt",
+      "categoryId": "tax",
+      "titleFa": "استعلام و بررسی بدهی و ابلاغیه مالیاتی",
+      "shortTitleFa": "بدهی مالیاتی",
+      "descriptionFa": "بررسی وضعیت ابلاغیه‌های مالیاتی، گواهی تسویه و راهنمای تقسیط یا اعتراض.",
+      "simpleTipFa": "توضیح کوتاه ابلاغیه‌ای که دریافت کرده‌اید را بفرستید.",
+      "feeToman": 60000,
+      "baseCostToman": 18000,
+      "turnaroundFa": "۲ ساعت",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#00B894",
+      "iconKey": "",
+      "requiredDocs": [
+        "نوع پرونده یا عکس ابلاغیه"
+      ],
+      "stepsFa": [
+        "بررسی ابلاغیه",
+        "اعلام دقیق مبلغ و مهلت",
+        "ارسال راهنمای اقدام"
+      ],
+      "formFields": [
+        {
+          "key": "notice_photo",
+          "labelFa": "تصویر ابلاغیه مالیاتی",
+          "hintFa": "در صورت وجود",
+          "type": "IMAGE",
+          "required": false,
+          "options": []
+        },
+        {
+          "key": "notes",
+          "labelFa": "شرح درخواست",
+          "hintFa": "کوتاه و ساده بنویسید",
+          "type": "MULTILINE",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 37,
+      "isActive": true
+    },
+    {
+      "id": "business_license",
+      "categoryId": "tax",
+      "titleFa": "چک‌لیست و مشاوره اخذ جواز کسب و اینماد",
+      "shortTitleFa": "جواز کسب و اینماد",
+      "descriptionFa": "معرفی کامل مراحل، مدارک و هزینه‌های دریافت جواز کسب صنفی و نماد اعتماد الکترونیکی (اینماد).",
+      "simpleTipFa": "نوع مغازه یا آدرس سایت خود را بنویسید.",
+      "feeToman": 75000,
+      "baseCostToman": 23000,
+      "turnaroundFa": "۱ تا ۲ ساعت",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#00B894",
+      "iconKey": "",
+      "requiredDocs": [
+        "نوع فعالیت",
+        "آدرس سایت (برای اینماد)"
+      ],
+      "stepsFa": [
+        "شناسایی اتحادیه یا مرجع",
+        "ارسال چک‌لیست دقیق",
+        "پشتیبانی ثبت‌نام"
+      ],
+      "formFields": [
+        {
+          "key": "kind",
+          "labelFa": "کدام مجوز؟",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "جواز کسب مغازه",
+            "اینماد فروشگاه اینترنتی",
+            "مجوز خانگی"
+          ]
+        },
+        {
+          "key": "field",
+          "labelFa": "حوزه فعالیت یا آدرس سایت",
+          "hintFa": "مثال: پوشاک / myshop.ir",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 38,
+      "isActive": true
+    },
+    {
+      "id": "khodnevis_rent",
+      "categoryId": "tax",
+      "titleFa": "تنظیم پیش‌نویس اجاره‌نامه و راهنمای خودنویس",
+      "shortTitleFa": "اجاره‌نامه خودنویس",
+      "descriptionFa": "آماده‌سازی اطلاعات و چک‌لیست ثبت قرارداد اجاره مسکن در سامانه خودنویس و دریافت کد رهگیری.",
+      "simpleTipFa": "اطلاعات مبلغ رهن/اجاره و تاریخ قرارداد را وارد کنید.",
+      "feeToman": 85000,
+      "baseCostToman": 26000,
+      "turnaroundFa": "۲ ساعت",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": true,
+      "badgeTextFa": "پرمتقاضی",
+      "accentHex": "#00B894",
+      "iconKey": "",
+      "requiredDocs": [
+        "سند مالکیت",
+        "مشخصات موجر و مستأجر",
+        "کد پستی ملک"
+      ],
+      "stepsFa": [
+        "دریافت شرایط قرارداد",
+        "تنظیم پیش‌نویس استاندارد",
+        "ارسال راهنمای ثبت نهایی"
+      ],
+      "formFields": [
+        {
+          "key": "deposit",
+          "labelFa": "مبلغ رهن (تومان)",
+          "hintFa": "مثال: ۳۰۰ میلیون تومان",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "rent",
+          "labelFa": "مبلغ اجاره ماهانه (تومان)",
+          "hintFa": "مثال: ۱۰ میلیون تومان",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "address",
+          "labelFa": "آدرس و کد پستی ملک",
+          "hintFa": "کامل بنویسید",
+          "type": "MULTILINE",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 39,
+      "isActive": true
+    },
+    {
+      "id": "flight_ticket",
+      "categoryId": "travel",
+      "titleFa": "جستجو و رزرو مشاوره‌ای بلیت هواپیما",
+      "shortTitleFa": "بلیت هواپیما",
+      "descriptionFa": "یافتن مناسب‌ترین پروازهای داخلی و خارجی با مقایسه ایرلاین‌ها و اعلام ۳ گزینه برتر.",
+      "simpleTipFa": "مبدا، مقصد و روز سفر را مشخص کنید تا ارزان‌ترین پروازها را پیدا کنیم.",
+      "feeToman": 35000,
+      "baseCostToman": 11000,
+      "turnaroundFa": "۲۰ دقیقه",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#7C4DFF",
+      "iconKey": "",
+      "requiredDocs": [
+        "مبدا و مقصد",
+        "تاریخ سفر",
+        "تعداد مسافران"
+      ],
+      "stepsFa": [
+        "جستجوی تمام ایرلاین‌ها",
+        "ارسال ۳ پیشنهاد اقتصادی",
+        "هماهنگی نهایی"
+      ],
+      "formFields": [
+        {
+          "key": "origin",
+          "labelFa": "شهر مبدا",
+          "hintFa": "مثال: تهران",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "destination",
+          "labelFa": "شهر مقصد",
+          "hintFa": "مثال: مشهد",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "date",
+          "labelFa": "تاریخ رفت",
+          "hintFa": "مثال: ۱۴۰۵/۱۱/۰۵",
+          "type": "DATE",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "passengers",
+          "labelFa": "تعداد مسافران",
+          "hintFa": "مثال: ۲ بزرگسال",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 40,
+      "isActive": true
+    },
+    {
+      "id": "train_bus",
+      "categoryId": "travel",
+      "titleFa": "جستجو و هماهنگی بلیت قطار و اتوبوس",
+      "shortTitleFa": "قطار و اتوبوس",
+      "descriptionFa": "بررسی ظرفیت قطارهای سریع‌السیر و اتوبوس‌های VIP در مسیرهای پرتردد کشور.",
+      "simpleTipFa": "مسیر و روز حرکتتان را بنویسید.",
+      "feeToman": 25000,
+      "baseCostToman": 8000,
+      "turnaroundFa": "۲۰ دقیقه",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#7C4DFF",
+      "iconKey": "",
+      "requiredDocs": [
+        "مبدا و مقصد",
+        "تاریخ حرکت"
+      ],
+      "stepsFa": [
+        "بررسی ظرفیت",
+        "ارسال گزینه‌های زمانی",
+        "راهنمای دریافت بلیت"
+      ],
+      "formFields": [
+        {
+          "key": "mode",
+          "labelFa": "نوع وسیله",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "قطار",
+            "اتوبوس VIP",
+            "فرقی ندارد"
+          ]
+        },
+        {
+          "key": "route",
+          "labelFa": "مبدا و مقصد",
+          "hintFa": "مثال: اصفهان به تهران",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "date",
+          "labelFa": "تاریخ حرکت",
+          "hintFa": "مثال: ۱۴۰۵/۱۰/۲۵",
+          "type": "DATE",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 41,
+      "isActive": true
+    },
+    {
+      "id": "hotel_booking",
+      "categoryId": "travel",
+      "titleFa": "معرفی و مقایسه هتل و اقامتگاه",
+      "shortTitleFa": "رزرو اقامتگاه",
+      "descriptionFa": "معرفی بهترین هتل‌ها، آپارتمان‌ها و اقامتگاه‌های بوم‌گردی متناسب با بودجه شما.",
+      "simpleTipFa": "شهر مقصد و بودجه تقریبی برای هر شب را بنویسید.",
+      "feeToman": 30000,
+      "baseCostToman": 9000,
+      "turnaroundFa": "۱ ساعت",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#7C4DFF",
+      "iconKey": "",
+      "requiredDocs": [
+        "شهر مقصد",
+        "تاریخ ورود و خروج"
+      ],
+      "stepsFa": [
+        "دریافت بودجه و شرایط",
+        "ارسال لیست مقایسه‌ای",
+        "هماهنگی رزرو"
+      ],
+      "formFields": [
+        {
+          "key": "city",
+          "labelFa": "شهر مقصد",
+          "hintFa": "مثال: کیش / یزد",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "nights",
+          "labelFa": "تعداد شب و نفرات",
+          "hintFa": "مثال: ۳ شب - ۴ نفر",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "budget",
+          "labelFa": "بودجه تقریبی هر شب",
+          "hintFa": "مثال: ۲ میلیون تومان",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 42,
+      "isActive": true
+    },
+    {
+      "id": "tour_guide",
+      "categoryId": "travel",
+      "titleFa": "مشاوره مدارک سفر خارجی و نوبت‌دهی",
+      "shortTitleFa": "مدارک سفر خارجی",
+      "descriptionFa": "تهیه چک‌لیست مدارک سفر، بیمه مسافرتی و راهنمای نوبت‌دهی ویزا یا گذرنامه.",
+      "simpleTipFa": "کشور مقصد را بنویسید تا لیست دقیق مدارک را ارسال کنیم.",
+      "feeToman": 70000,
+      "baseCostToman": 21000,
+      "turnaroundFa": "۲ ساعت",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#7C4DFF",
+      "iconKey": "",
+      "requiredDocs": [
+        "کشور مقصد",
+        "تاریخ تقریبی سفر"
+      ],
+      "stepsFa": [
+        "بررسی قوانین مقصد",
+        "ارسال چک‌لیست مدارک",
+        "راهنمای تکمیل فرم"
+      ],
+      "formFields": [
+        {
+          "key": "country",
+          "labelFa": "کشور مقصد",
+          "hintFa": "مثال: ترکیه / ارمنستان / دبی",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "travel_date",
+          "labelFa": "تاریخ تقریبی سفر",
+          "hintFa": "ماه و سال",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 43,
+      "isActive": true
+    },
+    {
+      "id": "typing_pro",
+      "categoryId": "typing",
+      "titleFa": "تایپ سریع فارسی و انگلیسی (دورکاری)",
+      "shortTitleFa": "تایپ تخصصی",
+      "descriptionFa": "تایپ دقیق جزوه، کتاب، جدول، فرمول و اسناد دست‌نویس با تحویل فایل Word و PDF.",
+      "simpleTipFa": "از صفحات دست‌نویس عکس واضح بگیرید و بفرستید.",
+      "feeToman": 50000,
+      "baseCostToman": 15000,
+      "turnaroundFa": "۲ تا ۱۲ ساعت",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": true,
+      "badgeTextFa": "دورکاری",
+      "accentHex": "#00B4D8",
+      "iconKey": "",
+      "requiredDocs": [
+        "تصویر واضح صفحات دست‌نویس یا فایل اولیه"
+      ],
+      "stepsFa": [
+        "ارسال عکس صفحات",
+        "تایپ و ویراستاری",
+        "تحویل فایل Word و PDF"
+      ],
+      "formFields": [
+        {
+          "key": "lang",
+          "labelFa": "زبان تایپ",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "فارسی",
+            "انگلیسی",
+            "ترکیبی فارسی و انگلیسی",
+            "همراه با فرمول ریاضی"
+          ]
+        },
+        {
+          "key": "page_count",
+          "labelFa": "تعداد صفحات تقریبی",
+          "hintFa": "مثال: ۵ صفحه",
+          "type": "NUMBER",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "page_img",
+          "labelFa": "تصویر صفحه دست‌نویس",
+          "hintFa": "از گالری انتخاب کنید",
+          "type": "IMAGE",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 44,
+      "isActive": true
+    },
+    {
+      "id": "official_letter",
+      "categoryId": "typing",
+      "titleFa": "نگارش و تنظیم نامه اداری و قرارداد",
+      "shortTitleFa": "نامه اداری",
+      "descriptionFa": "تنظیم حرفه‌ای نامه‌های رسمی، درخواست مرخصی، تسویه، قراردادهای همکاری و فرم‌های شرکتی.",
+      "simpleTipFa": "فقط بگید نامه برای کی هست و چی می‌خواید بگید؛ ما شیک و رسمی می‌نویسیم.",
+      "feeToman": 65000,
+      "baseCostToman": 20000,
+      "turnaroundFa": "۱ تا ۳ ساعت",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": null,
+      "accentHex": "#00B4D8",
+      "iconKey": "",
+      "requiredDocs": [
+        "نام گیرنده و موضوع",
+        "نکات کلیدی"
+      ],
+      "stepsFa": [
+        "دریافت توضیحات",
+        "نگارش رسمی و ویرایش",
+        "تحویل فایل Word و PDF"
+      ],
+      "formFields": [
+        {
+          "key": "receiver",
+          "labelFa": "گیرنده نامه کیست؟",
+          "hintFa": "مثال: مدیریت شرکت / رئیس بانک",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "content",
+          "labelFa": "توضیح آنچه می‌خواهید نوشته شود",
+          "hintFa": "به زبان ساده بنویسید",
+          "type": "MULTILINE",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 45,
+      "isActive": true
+    },
+    {
+      "id": "pdf_doc_prep",
+      "categoryId": "typing",
+      "titleFa": "اسکن، ادغام، فشرده‌سازی و تبدیل PDF",
+      "shortTitleFa": "تبدیل و ادغام PDF",
+      "descriptionFa": "اصلاح نور و کادر عکس مدارک، استانداردسازی حجم عکس پرسنلی برای سامانه‌ها و تبدیل PDF به Word.",
+      "simpleTipFa": "اگر سایتی عکس شما را قبول نمی‌کند به دلیل حجم زیاد، این خدمت مخصوص شماست.",
+      "feeToman": 30000,
+      "baseCostToman": 9000,
+      "turnaroundFa": "۱۵ تا ۳۰ دقیقه",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": "فوری",
+      "accentHex": "#00B4D8",
+      "iconKey": "",
+      "requiredDocs": [
+        "تصویر مدرک",
+        "سایز یا حجم مورد نیاز"
+      ],
+      "stepsFa": [
+        "ارسال فایل",
+        "بهینه‌سازی حجم و کیفیت",
+        "ارسال فایل استاندارد"
+      ],
+      "formFields": [
+        {
+          "key": "task",
+          "labelFa": "چه تغییری نیاز است؟",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "کاهش حجم عکس برای سایت",
+            "تبدیل عکس به PDF",
+            "ادغام چند مدرک در یک PDF",
+            "اصلاح عکس پرسنلی"
+          ]
+        },
+        {
+          "key": "target_size",
+          "labelFa": "حجم یا ابعاد درخواستی",
+          "hintFa": "مثال: زیر ۵۰ کیلوبایت",
+          "type": "TEXT",
+          "required": false,
+          "options": []
+        },
+        {
+          "key": "source_img",
+          "labelFa": "انتخاب تصویر مدرک",
+          "hintFa": "از گالری",
+          "type": "IMAGE",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 46,
+      "isActive": true
+    },
+    {
+      "id": "translation",
+      "categoryId": "typing",
+      "titleFa": "ترجمه متون عمومی و تخصصی",
+      "shortTitleFa": "ترجمه متون",
+      "descriptionFa": "ترجمه دقیق فارسی به انگلیسی و برعکس برای مقالات، رزومه، کاتالوگ و ایمیل‌های تجاری.",
+      "simpleTipFa": "عکس صفحه یا متن را بفرستید و زبان مقصد را انتخاب کنید.",
+      "feeToman": 140000,
+      "baseCostToman": 42000,
+      "turnaroundFa": "۲۴ ساعت",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": "دورکاری",
+      "accentHex": "#00B4D8",
+      "iconKey": "",
+      "requiredDocs": [
+        "متن یا تصویر صفحه",
+        "زبان مقصد"
+      ],
+      "stepsFa": [
+        "برآورد حجم",
+        "ترجمه و بازخوانی",
+        "تحویل فایل قابل ویرایش"
+      ],
+      "formFields": [
+        {
+          "key": "direction",
+          "labelFa": "جهت ترجمه",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "انگلیسی به فارسی",
+            "فارسی به انگلیسی"
+          ]
+        },
+        {
+          "key": "text_sample",
+          "labelFa": "متن یا توضیحات",
+          "hintFa": "اگر تصویر می‌فرستید تعداد صفحات را بنویسید",
+          "type": "MULTILINE",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "doc_img",
+          "labelFa": "تصویر صفحه (اختیاری)",
+          "hintFa": "واضح",
+          "type": "IMAGE",
+          "required": false,
+          "options": []
+        }
+      ],
+      "sortOrder": 47,
+      "isActive": true
+    },
+    {
+      "id": "audio_to_text",
+      "categoryId": "typing",
+      "titleFa": "پیاده‌سازی ویس و فایل صوتی به متن",
+      "shortTitleFa": "صوت به متن",
+      "descriptionFa": "تبدیل دقیق فایل‌های ضبط‌شده کلاس، جلسه و مصاحبه به متن ویرایش‌شده و دسته‌بندی‌شده.",
+      "simpleTipFa": "مدت زمان فایل صوتی را وارد کنید تا هزینه و زمان دقیق اعلام شود.",
+      "feeToman": 95000,
+      "baseCostToman": 29000,
+      "turnaroundFa": "۱۲ تا ۲۴ ساعت",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": "دورکاری",
+      "accentHex": "#00B4D8",
+      "iconKey": "",
+      "requiredDocs": [
+        "مدت زمان فایل صوتی",
+        "موضوع جلسه"
+      ],
+      "stepsFa": [
+        "هماهنگی دریافت فایل صوتی",
+        "تایپ دقیق کلمه‌به‌کلمه",
+        "ارسال Word و PDF"
+      ],
+      "formFields": [
+        {
+          "key": "duration",
+          "labelFa": "مدت زمان فایل صوتی (دقیقه)",
+          "hintFa": "مثال: ۴۵ دقیقه",
+          "type": "NUMBER",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "topic",
+          "labelFa": "موضوع فایل صوتی",
+          "hintFa": "کلاس درس / جلسه کاری / مصاحبه",
+          "type": "TEXT",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 48,
+      "isActive": true
+    },
+    {
+      "id": "resume_design",
+      "categoryId": "digital",
+      "titleFa": "طراحی رزومه حرفه‌ای فارسی و انگلیسی",
+      "shortTitleFa": "طراحی رزومه",
+      "descriptionFa": "طراحی گرافیکی رزومه مدرن و استاندارد ATS مخصوص استخدام در شرکت‌های داخلی و بین‌المللی.",
+      "simpleTipFa": "سوابق کار و تحصیل خود را ساده بنویسید؛ ما یک رزومه چشم‌نواز می‌سازیم.",
+      "feeToman": 130000,
+      "baseCostToman": 39000,
+      "turnaroundFa": "۲۴ ساعت",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": true,
+      "badgeTextFa": "تخفیف ویژه",
+      "accentHex": "#FF7A00",
+      "iconKey": "",
+      "requiredDocs": [
+        "سوابق شغلی و تحصیلی",
+        "مهارت‌ها",
+        "عکس پرسنلی (اختیاری)"
+      ],
+      "stepsFa": [
+        "انتخاب سبک رزومه",
+        "طراحی گرافیکی حرفه‌ای",
+        "ارسال PDF و فایل قابل ویرایش"
+      ],
+      "formFields": [
+        {
+          "key": "language",
+          "labelFa": "زبان رزومه",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "فارسی",
+            "انگلیسی",
+            "دوزبانه (فارسی و انگلیسی)"
+          ]
+        },
+        {
+          "key": "experience",
+          "labelFa": "سوابق تحصیلی، شغلی و مهارت‌ها",
+          "hintFa": "به‌صورت کوتاه و موردی بنویسید",
+          "type": "MULTILINE",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "avatar",
+          "labelFa": "عکس پرسنلی (اختیاری)",
+          "hintFa": "واضح",
+          "type": "IMAGE",
+          "required": false,
+          "options": []
+        }
+      ],
+      "sortOrder": 49,
+      "isActive": true
+    },
+    {
+      "id": "graphic_design",
+      "categoryId": "digital",
+      "titleFa": "طراحی لوگو، کارت ویزیت و بنر تبلیغاتی",
+      "shortTitleFa": "طراحی گرافیک",
+      "descriptionFa": "طراحی هویت بصری اختصاصی برای کسب‌وکار، پیج اینستاگرام، تراکت و کارت ویزیت آماده چاپ.",
+      "simpleTipFa": "نام فروشگاه یا برند و رنگ‌های دلخواهتان را بنویسید.",
+      "feeToman": 220000,
+      "baseCostToman": 66000,
+      "turnaroundFa": "۴۸ ساعت",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": "دورکاری",
+      "accentHex": "#FF7A00",
+      "iconKey": "",
+      "requiredDocs": [
+        "نام برند",
+        "رنگ‌های پیشنهادی",
+        "متن روی طرح"
+      ],
+      "stepsFa": [
+        "طراحی اتود اولیه",
+        "اعمال اصلاحات شما",
+        "تحویل فایل چاپی و وب"
+      ],
+      "formFields": [
+        {
+          "key": "design_type",
+          "labelFa": "نوع طرح",
+          "hintFa": "انتخاب کنید",
+          "type": "SELECT",
+          "required": true,
+          "options": [
+            "لوگو اختصاصی",
+            "کارت ویزیت",
+            "بنر و پوستر",
+            "کاور و پست اینستاگرام"
+          ]
+        },
+        {
+          "key": "brand",
+          "labelFa": "نام برند و توضیحات",
+          "hintFa": "حوزه کار، رنگ دلخواه و متن روی طرح",
+          "type": "MULTILINE",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 50,
+      "isActive": true
+    },
+    {
+      "id": "powerpoint_pro",
+      "categoryId": "digital",
+      "titleFa": "ساخت ارائه پاورپوینت دفاع و جلسات",
+      "shortTitleFa": "پاورپوینت",
+      "descriptionFa": "طراحی اسلایدهای جذاب و انیمیشنی برای جلسه دفاع دانشگاهی، ارائه شرکتی و سمینار.",
+      "simpleTipFa": "تعداد اسلاید و موضوع ارائه را مشخص کنید.",
+      "feeToman": 110000,
+      "baseCostToman": 33000,
+      "turnaroundFa": "۲۴ ساعت",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": "دورکاری",
+      "accentHex": "#FF7A00",
+      "iconKey": "",
+      "requiredDocs": [
+        "متن موضوع",
+        "تعداد تقریبی اسلاید"
+      ],
+      "stepsFa": [
+        "طراحی ساختار اسلایدها",
+        "چیدمان گرافیکی و انیمیشن",
+        "ارسال PPTX و PDF"
+      ],
+      "formFields": [
+        {
+          "key": "slides",
+          "labelFa": "تعداد اسلاید تقریبی",
+          "hintFa": "مثال: ۲۰ اسلاید",
+          "type": "NUMBER",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "topic",
+          "labelFa": "موضوع ارائه و نکات اصلی",
+          "hintFa": "کوتاه توضیح دهید",
+          "type": "MULTILINE",
+          "required": true,
+          "options": []
+        }
+      ],
+      "sortOrder": 51,
+      "isActive": true
+    },
+    {
+      "id": "custom_online_task",
+      "categoryId": "digital",
+      "titleFa": "درخواست خدمت اینترنتی یا ثبت آگهی سفارشی",
+      "shortTitleFa": "خدمت سفارشی",
+      "descriptionFa": "اگر کار اینترنتی خاص یا درج آگهی (دیوار/شیپور/پشتیبانی سایت) مد نظرتان است، اینجا توضیح دهید تا فوری انجام شود.",
+      "simpleTipFa": "هر کاری که در لیست پیدا نکردید، به زبان ساده همینجا بنویسید!",
+      "feeToman": 0,
+      "baseCostToman": 0,
+      "turnaroundFa": "پاسخ در ۱۵ دقیقه",
+      "estimatedMinutes": 30,
+      "isRemote": true,
+      "isPopular": false,
+      "badgeTextFa": "پاسخ سریع",
+      "accentHex": "#607496",
+      "iconKey": "",
+      "requiredDocs": [
+        "شرح دقیق درخواست"
+      ],
+      "stepsFa": [
+        "بررسی درخواست توسط کارشناس",
+        "اعلام دقیق قیمت و زمان",
+        "شروع انجام پس از تأیید شما"
+      ],
+      "formFields": [
+        {
+          "key": "custom_desc",
+          "labelFa": "چه کاری می‌خواهید برایتان انجام دهیم؟",
+          "hintFa": "با زبان ساده توضیح دهید",
+          "type": "MULTILINE",
+          "required": true,
+          "options": []
+        },
+        {
+          "key": "ref_img",
+          "labelFa": "تصویر کمکی (اختیاری)",
+          "hintFa": "از گالری",
+          "type": "IMAGE",
+          "required": false,
+          "options": []
+        }
+      ],
+      "sortOrder": 52,
+      "isActive": true
+    }
+  ],
+  "featuredOffers": [
+    {
+      "id": "offer_violation",
+      "serviceId": "car_violation",
+      "badgeFa": "پیشنهاد ویژه",
+      "titleFa": "استعلام و راهنمای خلافی خودرو",
+      "subtitleFa": "سریع، آسان و کاملاً غیرحضوری بدون صف!",
+      "buttonFa": "شروع سفارش",
+      "colorHex": "#1668F3",
+      "accentHex": "#1FE0A1",
+      "imageKey": "car",
+      "sortOrder": 1,
+      "isActive": true
+    },
+    {
+      "id": "offer_konkur",
+      "serviceId": "konkur_reg",
+      "badgeFa": "فصل ثبت‌نام",
+      "titleFa": "ثبت‌نام کنکور و دانشگاه‌ها",
+      "subtitleFa": "بررسی دقیق مدارک توسط کارشناس کافی‌نت",
+      "buttonFa": "ثبت درخواست",
+      "colorHex": "#5B3FE6",
+      "accentHex": "#FFD166",
+      "imageKey": "edu",
+      "sortOrder": 2,
+      "isActive": true
+    },
+    {
+      "id": "offer_resume",
+      "serviceId": "resume_design",
+      "badgeFa": "تخفیف ویژه",
+      "titleFa": "طراحی رزومه، تایپ و PDF",
+      "subtitleFa": "تحویل سریع فایل استاندارد و حرفه‌ای",
+      "buttonFa": "سفارش سریع",
+      "colorHex": "#0E9F74",
+      "accentHex": "#FFFFFF",
+      "imageKey": "doc",
+      "sortOrder": 3,
+      "isActive": true
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "phone": "09124451120",
+      "first_name": "حسین",
+      "last_name": "مرادی",
+      "national_code": "0014829312",
+      "province": "تهران",
+      "city": "تهران",
+      "gender": "male",
+      "email": "",
+      "created_at": "2026-12-18 18:59:32",
+      "updated_at": "2026-12-30 18:59:32"
+    },
+    {
+      "id": 2,
+      "phone": "09127739904",
+      "first_name": "نگین",
+      "last_name": "فرهادی",
+      "national_code": "0023910421",
+      "province": "تهران",
+      "city": "کرج",
+      "gender": "female",
+      "email": "",
+      "created_at": "2026-12-19 18:59:32",
+      "updated_at": "2026-12-30 18:59:32"
+    },
+    {
+      "id": 3,
+      "phone": "09362218490",
+      "first_name": "مهدی",
+      "last_name": "کاظمی",
+      "national_code": "0491028371",
+      "province": "اصفهان",
+      "city": "اصفهان",
+      "gender": "male",
+      "email": "",
+      "created_at": "2026-12-21 18:59:32",
+      "updated_at": "2026-12-30 18:59:32"
+    },
+    {
+      "id": 4,
+      "phone": "09153389011",
+      "first_name": "فاطمه",
+      "last_name": "نوری",
+      "national_code": "0928371625",
+      "province": "خراسان رضوی",
+      "city": "مشهد",
+      "gender": "female",
+      "email": "",
+      "created_at": "2026-12-23 18:59:32",
+      "updated_at": "2026-12-30 18:59:32"
+    },
+    {
+      "id": 5,
+      "phone": "09174401287",
+      "first_name": "امیر",
+      "last_name": "شریفی",
+      "national_code": "2281930412",
+      "province": "فارس",
+      "city": "شیراز",
+      "gender": "male",
+      "email": "",
+      "created_at": "2026-12-25 18:59:32",
+      "updated_at": "2026-12-30 18:59:32"
+    },
+    {
+      "id": 6,
+      "phone": "09138812033",
+      "first_name": "زهرا",
+      "last_name": "جعفری",
+      "national_code": "1283901245",
+      "province": "تهران",
+      "city": "شهریار",
+      "gender": "female",
+      "email": "",
+      "created_at": "2026-12-27 18:59:32",
+      "updated_at": "2026-12-30 18:59:32"
+    },
+    {
+      "id": 7,
+      "phone": "09141193827",
+      "first_name": "پویا",
+      "last_name": "اکبری",
+      "national_code": "1374829104",
+      "province": "آذربایجان شرقی",
+      "city": "تبریز",
+      "gender": "male",
+      "email": "",
+      "created_at": "2026-12-29 18:59:32",
+      "updated_at": "2026-12-30 18:59:32"
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "tracking_code": "ARS-104201",
+      "user_phone": "09124451120",
+      "user_name": "حسین مرادی",
+      "service_id": "car_violation",
+      "service_title": "استعلام و راهنمای خلافی خودرو",
+      "category_id": "vehicle",
+      "fee_toman": 35000,
+      "base_cost_toman": 11000,
+      "operator_commission_toman": 0,
+      "office_net_profit_toman": 24000,
+      "commission_rule_label": "تخصیص داده نشده",
+      "settlement_status": "unpaid",
+      "settlement_id": null,
+      "status_code": "pending",
+      "notes": "لطفاً عکس دوربین‌ها را هم ارسال کنید.",
+      "submitted_fields_json": "{\"plate\":\"۴۸ ج ۷۱۲ ایران ۶۶\",\"owner_national\":\"0014829312\"}",
+      "attachment_url": null,
+      "estimated_minutes": 30,
+      "estimated_completion_at_ms": 1798658252723,
+      "admin_note": null,
+      "assigned_operator_id": null,
+      "assigned_operator_name": null,
+      "assigned_at_ms": null,
+      "started_at_ms": null,
+      "completed_at_ms": null,
+      "duration_minutes": null,
+      "assignment_history": [],
+      "created_at": "2026-12-30 18:47:32",
+      "updated_at": "2026-12-30 18:47:32"
+    },
+    {
+      "id": 2,
+      "tracking_code": "ARS-104202",
+      "user_phone": "09127739904",
+      "user_name": "نگین فرهادی",
+      "service_id": "konkur_reg",
+      "service_title": "ثبت‌نام کنکور سراسری، ارشد و دکتری",
+      "category_id": "education",
+      "fee_toman": 120000,
+      "base_cost_toman": 36000,
+      "operator_commission_toman": 0,
+      "office_net_profit_toman": 84000,
+      "commission_rule_label": "تخصیص داده نشده",
+      "settlement_status": "unpaid",
+      "settlement_id": null,
+      "status_code": "pending",
+      "notes": "رشته تجربی - منطقه ۱",
+      "submitted_fields_json": "{\"track\":\"علوم تجربی\"}",
+      "attachment_url": null,
+      "estimated_minutes": 30,
+      "estimated_completion_at_ms": 1798657532723,
+      "admin_note": null,
+      "assigned_operator_id": null,
+      "assigned_operator_name": null,
+      "assigned_at_ms": null,
+      "started_at_ms": null,
+      "completed_at_ms": null,
+      "duration_minutes": null,
+      "assignment_history": [],
+      "created_at": "2026-12-30 18:35:32",
+      "updated_at": "2026-12-30 18:35:32"
+    },
+    {
+      "id": 3,
+      "tracking_code": "ARS-104203",
+      "user_phone": "09362218490",
+      "user_name": "مهدی کاظمی",
+      "service_id": "plate_appointment",
+      "service_title": "نوبت‌دهی اینترنتی تعویض پلاک",
+      "category_id": "vehicle",
+      "fee_toman": 55000,
+      "base_cost_toman": 17000,
+      "operator_commission_toman": 15200,
+      "office_net_profit_toman": 22800,
+      "commission_rule_label": "سراسری: 40٪ از سود خالص",
+      "settlement_status": "unpaid",
+      "settlement_id": null,
+      "status_code": "in_progress",
+      "notes": "ترجیحاً مرکز میثم تهران",
+      "submitted_fields_json": "{\"city\":\"تهران - میثم\",\"vehicle_type\":\"سواری\"}",
+      "attachment_url": null,
+      "estimated_minutes": 30,
+      "estimated_completion_at_ms": 1798657892723,
+      "admin_note": null,
+      "assigned_operator_id": 2,
+      "assigned_operator_name": "علی رضایی",
+      "assigned_at_ms": 1798656212723,
+      "started_at_ms": 1798656332723,
+      "completed_at_ms": null,
+      "duration_minutes": null,
+      "assignment_history": [
+        {
+          "at": "2026-12-30 18:43:32",
+          "fromOperatorId": null,
+          "fromOperatorName": "صف انتظار",
+          "toOperatorId": 2,
+          "toOperatorName": "علی رضایی",
+          "byAdminName": "آرسام سعادتی",
+          "note": "تخصیص اولیه"
+        }
+      ],
+      "created_at": "2026-12-30 18:41:32",
+      "updated_at": "2026-12-30 18:45:32"
+    },
+    {
+      "id": 4,
+      "tracking_code": "ARS-104204",
+      "user_phone": "09153389011",
+      "user_name": "فاطمه نوری",
+      "service_id": "resume_design",
+      "service_title": "طراحی رزومه حرفه‌ای فارسی و انگلیسی",
+      "category_id": "digital",
+      "fee_toman": 130000,
+      "base_cost_toman": 39000,
+      "operator_commission_toman": 34750,
+      "office_net_profit_toman": 56250,
+      "commission_rule_label": "اختصاصی: ترکیبی ثابت + 25٪ سود",
+      "settlement_status": "unpaid",
+      "settlement_id": null,
+      "status_code": "reviewing",
+      "notes": "قالب دو زبانه فارسی و انگلیسی",
+      "submitted_fields_json": "{\"language\":\"دوزبانه\"}",
+      "attachment_url": null,
+      "estimated_minutes": 30,
+      "estimated_completion_at_ms": 1798657112723,
+      "admin_note": null,
+      "assigned_operator_id": 4,
+      "assigned_operator_name": "رضا کریمی",
+      "assigned_at_ms": 1798655432723,
+      "started_at_ms": 1798655552723,
+      "completed_at_ms": null,
+      "duration_minutes": null,
+      "assignment_history": [
+        {
+          "at": "2026-12-30 18:30:32",
+          "fromOperatorId": null,
+          "fromOperatorName": "صف انتظار",
+          "toOperatorId": 4,
+          "toOperatorName": "رضا کریمی",
+          "byAdminName": "آرسام سعادتی",
+          "note": "تخصیص اولیه"
+        }
+      ],
+      "created_at": "2026-12-30 18:28:32",
+      "updated_at": "2026-12-30 18:32:32"
+    },
+    {
+      "id": 5,
+      "tracking_code": "ARS-104205",
+      "user_phone": "09174401287",
+      "user_name": "امیر شریفی",
+      "service_id": "car_violation",
+      "service_title": "استعلام و راهنمای خلافی خودرو",
+      "category_id": "vehicle",
+      "fee_toman": 35000,
+      "base_cost_toman": 11000,
+      "operator_commission_toman": 9600,
+      "office_net_profit_toman": 14400,
+      "commission_rule_label": "سراسری: 40٪ از سود خالص",
+      "settlement_status": "unpaid",
+      "settlement_id": null,
+      "status_code": "completed",
+      "notes": "",
+      "submitted_fields_json": "{\"plate\":\"۱۹ س ۳۲۱ ایران ۷۳\"}",
+      "attachment_url": null,
+      "estimated_minutes": 30,
+      "estimated_completion_at_ms": 1798654172723,
+      "admin_note": null,
+      "assigned_operator_id": 2,
+      "assigned_operator_name": "علی رضایی",
+      "assigned_at_ms": 1798652492723,
+      "started_at_ms": 1798652612723,
+      "completed_at_ms": 1798653212723,
+      "duration_minutes": 14,
+      "assignment_history": [
+        {
+          "at": "2026-12-30 17:41:32",
+          "fromOperatorId": null,
+          "fromOperatorName": "صف انتظار",
+          "toOperatorId": 2,
+          "toOperatorName": "علی رضایی",
+          "byAdminName": "آرسام سعادتی",
+          "note": "تخصیص اولیه"
+        }
+      ],
+      "created_at": "2026-12-30 17:39:32",
+      "updated_at": "2026-12-30 17:53:32"
+    },
+    {
+      "id": 6,
+      "tracking_code": "ARS-104206",
+      "user_phone": "09138812033",
+      "user_name": "زهرا جعفری",
+      "service_id": "resume_design",
+      "service_title": "طراحی رزومه حرفه‌ای فارسی و انگلیسی",
+      "category_id": "digital",
+      "fee_toman": 130000,
+      "base_cost_toman": 39000,
+      "operator_commission_toman": 40950,
+      "office_net_profit_toman": 50050,
+      "commission_rule_label": "اختصاصی: 45٪ از سود خالص",
+      "settlement_status": "unpaid",
+      "settlement_id": null,
+      "status_code": "completed",
+      "notes": "",
+      "submitted_fields_json": "{}",
+      "attachment_url": null,
+      "estimated_minutes": 30,
+      "estimated_completion_at_ms": 1798651172723,
+      "admin_note": null,
+      "assigned_operator_id": 3,
+      "assigned_operator_name": "سارا محمدی",
+      "assigned_at_ms": 1798649492723,
+      "started_at_ms": 1798649612723,
+      "completed_at_ms": 1798650932723,
+      "duration_minutes": 26,
+      "assignment_history": [
+        {
+          "at": "2026-12-30 16:51:32",
+          "fromOperatorId": null,
+          "fromOperatorName": "صف انتظار",
+          "toOperatorId": 3,
+          "toOperatorName": "سارا محمدی",
+          "byAdminName": "آرسام سعادتی",
+          "note": "تخصیص اولیه"
+        }
+      ],
+      "created_at": "2026-12-30 16:49:32",
+      "updated_at": "2026-12-30 17:15:32"
+    },
+    {
+      "id": 7,
+      "tracking_code": "ARS-104207",
+      "user_phone": "09141193827",
+      "user_name": "پویا اکبری",
+      "service_id": "powerpoint_pro",
+      "service_title": "ساخت ارائه پاورپوینت دفاع و جلسات",
+      "category_id": "digital",
+      "fee_toman": 110000,
+      "base_cost_toman": 33000,
+      "operator_commission_toman": 34650,
+      "office_net_profit_toman": 42350,
+      "commission_rule_label": "اختصاصی: 45٪ از سود خالص",
+      "settlement_status": "unpaid",
+      "settlement_id": null,
+      "status_code": "completed",
+      "notes": "",
+      "submitted_fields_json": "{}",
+      "attachment_url": null,
+      "estimated_minutes": 30,
+      "estimated_completion_at_ms": 1798648472723,
+      "admin_note": null,
+      "assigned_operator_id": 3,
+      "assigned_operator_name": "سارا محمدی",
+      "assigned_at_ms": 1798646792723,
+      "started_at_ms": 1798646912723,
+      "completed_at_ms": 1798648712723,
+      "duration_minutes": 34,
+      "assignment_history": [
+        {
+          "at": "2026-12-30 16:06:32",
+          "fromOperatorId": null,
+          "fromOperatorName": "صف انتظار",
+          "toOperatorId": 3,
+          "toOperatorName": "سارا محمدی",
+          "byAdminName": "آرسام سعادتی",
+          "note": "تخصیص اولیه"
+        }
+      ],
+      "created_at": "2026-12-30 16:04:32",
+      "updated_at": "2026-12-30 16:38:32"
+    },
+    {
+      "id": 8,
+      "tracking_code": "ARS-104208",
+      "user_phone": "09124451120",
+      "user_name": "حسین مرادی",
+      "service_id": "fuel_card",
+      "service_title": "درخواست و پیگیری کارت سوخت المثنی",
+      "category_id": "vehicle",
+      "fee_toman": 45000,
+      "base_cost_toman": 14000,
+      "operator_commission_toman": 19750,
+      "office_net_profit_toman": 11250,
+      "commission_rule_label": "اختصاصی: ترکیبی ثابت + 25٪ سود",
+      "settlement_status": "unpaid",
+      "settlement_id": null,
+      "status_code": "completed",
+      "notes": "",
+      "submitted_fields_json": "{}",
+      "attachment_url": null,
+      "estimated_minutes": 30,
+      "estimated_completion_at_ms": 1798646372723,
+      "admin_note": null,
+      "assigned_operator_id": 4,
+      "assigned_operator_name": "رضا کریمی",
+      "assigned_at_ms": 1798644692723,
+      "started_at_ms": 1798644812723,
+      "completed_at_ms": 1798645832723,
+      "duration_minutes": 21,
+      "assignment_history": [
+        {
+          "at": "2026-12-30 15:31:32",
+          "fromOperatorId": null,
+          "fromOperatorName": "صف انتظار",
+          "toOperatorId": 4,
+          "toOperatorName": "رضا کریمی",
+          "byAdminName": "آرسام سعادتی",
+          "note": "تخصیص اولیه"
+        }
+      ],
+      "created_at": "2026-12-30 15:29:32",
+      "updated_at": "2026-12-30 15:50:32"
+    },
+    {
+      "id": 9,
+      "tracking_code": "ARS-104209",
+      "user_phone": "09127739904",
+      "user_name": "نگین فرهادی",
+      "service_id": "car_transfer_tax",
+      "service_title": "محاسبه و راهنمای مالیات نقل‌وانتقال خودرو",
+      "category_id": "vehicle",
+      "fee_toman": 50000,
+      "base_cost_toman": 15000,
+      "operator_commission_toman": 14000,
+      "office_net_profit_toman": 21000,
+      "commission_rule_label": "سراسری: 40٪ از سود خالص",
+      "settlement_status": "unpaid",
+      "settlement_id": null,
+      "status_code": "completed",
+      "notes": "",
+      "submitted_fields_json": "{}",
+      "attachment_url": null,
+      "estimated_minutes": 30,
+      "estimated_completion_at_ms": 1798561772723,
+      "admin_note": null,
+      "assigned_operator_id": 2,
+      "assigned_operator_name": "علی رضایی",
+      "assigned_at_ms": 1798560092723,
+      "started_at_ms": 1798560212723,
+      "completed_at_ms": 1798561112723,
+      "duration_minutes": 19,
+      "assignment_history": [
+        {
+          "at": "2026-12-29 16:01:32",
+          "fromOperatorId": null,
+          "fromOperatorName": "صف انتظار",
+          "toOperatorId": 2,
+          "toOperatorName": "علی رضایی",
+          "byAdminName": "آرسام سعادتی",
+          "note": "تخصیص اولیه"
+        }
+      ],
+      "created_at": "2026-12-29 15:59:32",
+      "updated_at": "2026-12-29 16:18:32"
+    },
+    {
+      "id": 10,
+      "tracking_code": "ARS-104210",
+      "user_phone": "09362218490",
+      "user_name": "مهدی کاظمی",
+      "service_id": "konkur_reg",
+      "service_title": "ثبت‌نام کنکور سراسری، ارشد و دکتری",
+      "category_id": "education",
+      "fee_toman": 120000,
+      "base_cost_toman": 36000,
+      "operator_commission_toman": 37800,
+      "office_net_profit_toman": 46200,
+      "commission_rule_label": "اختصاصی: 45٪ از سود خالص",
+      "settlement_status": "unpaid",
+      "settlement_id": null,
+      "status_code": "completed",
+      "notes": "",
+      "submitted_fields_json": "{}",
+      "attachment_url": null,
+      "estimated_minutes": 30,
+      "estimated_completion_at_ms": 1798558172723,
+      "admin_note": null,
+      "assigned_operator_id": 3,
+      "assigned_operator_name": "سارا محمدی",
+      "assigned_at_ms": 1798556492723,
+      "started_at_ms": 1798556612723,
+      "completed_at_ms": 1798557692723,
+      "duration_minutes": 22,
+      "assignment_history": [
+        {
+          "at": "2026-12-29 15:01:32",
+          "fromOperatorId": null,
+          "fromOperatorName": "صف انتظار",
+          "toOperatorId": 3,
+          "toOperatorName": "سارا محمدی",
+          "byAdminName": "آرسام سعادتی",
+          "note": "تخصیص اولیه"
+        }
+      ],
+      "created_at": "2026-12-29 14:59:32",
+      "updated_at": "2026-12-29 15:21:32"
+    },
+    {
+      "id": 11,
+      "tracking_code": "ARS-104211",
+      "user_phone": "09153389011",
+      "user_name": "فاطمه نوری",
+      "service_id": "graphic_design",
+      "service_title": "طراحی لوگو، کارت ویزیت و بنر تبلیغاتی",
+      "category_id": "digital",
+      "fee_toman": 240000,
+      "base_cost_toman": 45000,
+      "operator_commission_toman": 25000,
+      "office_net_profit_toman": 170000,
+      "commission_rule_label": "اختصاصی: مبلغ ثابت",
+      "settlement_status": "unpaid",
+      "settlement_id": null,
+      "status_code": "completed",
+      "notes": "",
+      "submitted_fields_json": "{}",
+      "attachment_url": null,
+      "estimated_minutes": 30,
+      "estimated_completion_at_ms": 1798553972723,
+      "admin_note": null,
+      "assigned_operator_id": 5,
+      "assigned_operator_name": "مریم احمدی",
+      "assigned_at_ms": 1798552292723,
+      "started_at_ms": 1798552412723,
+      "completed_at_ms": 1798555052723,
+      "duration_minutes": 48,
+      "assignment_history": [
+        {
+          "at": "2026-12-29 13:51:32",
+          "fromOperatorId": null,
+          "fromOperatorName": "صف انتظار",
+          "toOperatorId": 5,
+          "toOperatorName": "مریم احمدی",
+          "byAdminName": "آرسام سعادتی",
+          "note": "تخصیص اولیه"
+        }
+      ],
+      "created_at": "2026-12-29 13:49:32",
+      "updated_at": "2026-12-29 14:37:32"
+    },
+    {
+      "id": 12,
+      "tracking_code": "ARS-104212",
+      "user_phone": "09174401287",
+      "user_name": "امیر شریفی",
+      "service_id": "scrap_car",
+      "service_title": "ثبت‌نام طرح اسقاط خودروهای فرسوده",
+      "category_id": "vehicle",
+      "fee_toman": 85000,
+      "base_cost_toman": 26000,
+      "operator_commission_toman": 0,
+      "office_net_profit_toman": 0,
+      "commission_rule_label": "بدون پورسانت (ناموفق / لغو)",
+      "settlement_status": "unpaid",
+      "settlement_id": null,
+      "status_code": "failed",
+      "notes": "تصویر برگ سبز ناخوانا بود و مشتری پاسخ نداد.",
+      "submitted_fields_json": "{}",
+      "attachment_url": null,
+      "estimated_minutes": 30,
+      "estimated_completion_at_ms": 1798549172723,
+      "admin_note": "نیاز به پیگیری مجدد مدارک از مشتری",
+      "assigned_operator_id": 4,
+      "assigned_operator_name": "رضا کریمی",
+      "assigned_at_ms": 1798547492723,
+      "started_at_ms": 1798547612723,
+      "completed_at_ms": 1798549472723,
+      "duration_minutes": 35,
+      "assignment_history": [
+        {
+          "at": "2026-12-29 12:31:32",
+          "fromOperatorId": null,
+          "fromOperatorName": "صف انتظار",
+          "toOperatorId": 4,
+          "toOperatorName": "رضا کریمی",
+          "byAdminName": "آرسام سعادتی",
+          "note": "تخصیص اولیه"
+        }
+      ],
+      "created_at": "2026-12-29 12:29:32",
+      "updated_at": "2026-12-29 13:04:32"
+    },
+    {
+      "id": 13,
+      "tracking_code": "ARS-104213",
+      "user_phone": "09138812033",
+      "user_name": "زهرا جعفری",
+      "service_id": "plate_appointment",
+      "service_title": "نوبت‌دهی اینترنتی تعویض پلاک",
+      "category_id": "vehicle",
+      "fee_toman": 55000,
+      "base_cost_toman": 17000,
+      "operator_commission_toman": 15200,
+      "office_net_profit_toman": 22800,
+      "commission_rule_label": "سراسری: 40٪ از سود خالص",
+      "settlement_status": "unpaid",
+      "settlement_id": null,
+      "status_code": "completed",
+      "notes": "",
+      "submitted_fields_json": "{}",
+      "attachment_url": null,
+      "estimated_minutes": 30,
+      "estimated_completion_at_ms": 1798477772723,
+      "admin_note": null,
+      "assigned_operator_id": 2,
+      "assigned_operator_name": "علی رضایی",
+      "assigned_at_ms": 1798476092723,
+      "started_at_ms": 1798476212723,
+      "completed_at_ms": 1798476932723,
+      "duration_minutes": 16,
+      "assignment_history": [
+        {
+          "at": "2026-12-28 16:41:32",
+          "fromOperatorId": null,
+          "fromOperatorName": "صف انتظار",
+          "toOperatorId": 2,
+          "toOperatorName": "علی رضایی",
+          "byAdminName": "آرسام سعادتی",
+          "note": "تخصیص اولیه"
+        }
+      ],
+      "created_at": "2026-12-28 16:39:32",
+      "updated_at": "2026-12-28 16:55:32"
+    },
+    {
+      "id": 14,
+      "tracking_code": "ARS-104214",
+      "user_phone": "09141193827",
+      "user_name": "پویا اکبری",
+      "service_id": "audio_to_text",
+      "service_title": "پیاده‌سازی ویس و فایل صوتی به متن",
+      "category_id": "typing",
+      "fee_toman": 95000,
+      "base_cost_toman": 29000,
+      "operator_commission_toman": 29700,
+      "office_net_profit_toman": 36300,
+      "commission_rule_label": "اختصاصی: 45٪ از سود خالص",
+      "settlement_status": "unpaid",
+      "settlement_id": null,
+      "status_code": "completed",
+      "notes": "",
+      "submitted_fields_json": "{}",
+      "attachment_url": null,
+      "estimated_minutes": 30,
+      "estimated_completion_at_ms": 1798470572723,
+      "admin_note": null,
+      "assigned_operator_id": 3,
+      "assigned_operator_name": "سارا محمدی",
+      "assigned_at_ms": 1798468892723,
+      "started_at_ms": 1798469012723,
+      "completed_at_ms": 1798470452723,
+      "duration_minutes": 28,
+      "assignment_history": [
+        {
+          "at": "2026-12-28 14:41:32",
+          "fromOperatorId": null,
+          "fromOperatorName": "صف انتظار",
+          "toOperatorId": 3,
+          "toOperatorName": "سارا محمدی",
+          "byAdminName": "آرسام سعادتی",
+          "note": "تخصیص اولیه"
+        }
+      ],
+      "created_at": "2026-12-28 14:39:32",
+      "updated_at": "2026-12-28 15:07:32"
+    },
+    {
+      "id": 15,
+      "tracking_code": "ARS-104215",
+      "user_phone": "09124451120",
+      "user_name": "حسین مرادی",
+      "service_id": "car_violation",
+      "service_title": "استعلام و راهنمای خلافی خودرو",
+      "category_id": "vehicle",
+      "fee_toman": 35000,
+      "base_cost_toman": 11000,
+      "operator_commission_toman": 18000,
+      "office_net_profit_toman": 6000,
+      "commission_rule_label": "اختصاصی: ترکیبی ثابت + 25٪ سود",
+      "settlement_status": "unpaid",
+      "settlement_id": null,
+      "status_code": "completed",
+      "notes": "",
+      "submitted_fields_json": "{}",
+      "attachment_url": null,
+      "estimated_minutes": 30,
+      "estimated_completion_at_ms": 1798460972723,
+      "admin_note": null,
+      "assigned_operator_id": 4,
+      "assigned_operator_name": "رضا کریمی",
+      "assigned_at_ms": 1798459292723,
+      "started_at_ms": 1798459412723,
+      "completed_at_ms": 1798460792723,
+      "duration_minutes": 27,
+      "assignment_history": [
+        {
+          "at": "2026-12-28 12:01:32",
+          "fromOperatorId": null,
+          "fromOperatorName": "صف انتظار",
+          "toOperatorId": 4,
+          "toOperatorName": "رضا کریمی",
+          "byAdminName": "آرسام سعادتی",
+          "note": "تخصیص اولیه"
+        }
+      ],
+      "created_at": "2026-12-28 11:59:32",
+      "updated_at": "2026-12-28 12:26:32"
+    },
+    {
+      "id": 16,
+      "tracking_code": "ARS-104216",
+      "user_phone": "09127739904",
+      "user_name": "نگین فرهادی",
+      "service_id": "resume_design",
+      "service_title": "طراحی رزومه حرفه‌ای فارسی و انگلیسی",
+      "category_id": "digital",
+      "fee_toman": 130000,
+      "base_cost_toman": 39000,
+      "operator_commission_toman": 40950,
+      "office_net_profit_toman": 50050,
+      "commission_rule_label": "اختصاصی: 45٪ از سود خالص",
+      "settlement_status": "settled",
+      "settlement_id": 1,
+      "status_code": "completed",
+      "notes": "",
+      "submitted_fields_json": "{}",
+      "attachment_url": null,
+      "estimated_minutes": 30,
+      "estimated_completion_at_ms": 1798393172723,
+      "admin_note": null,
+      "assigned_operator_id": 3,
+      "assigned_operator_name": "سارا محمدی",
+      "assigned_at_ms": 1798391492723,
+      "started_at_ms": 1798391612723,
+      "completed_at_ms": 1798392632723,
+      "duration_minutes": 21,
+      "assignment_history": [
+        {
+          "at": "2026-12-27 17:11:32",
+          "fromOperatorId": null,
+          "fromOperatorName": "صف انتظار",
+          "toOperatorId": 3,
+          "toOperatorName": "سارا محمدی",
+          "byAdminName": "آرسام سعادتی",
+          "note": "تخصیص اولیه"
+        }
+      ],
+      "created_at": "2026-12-27 17:09:32",
+      "updated_at": "2026-12-27 17:30:32"
+    },
+    {
+      "id": 17,
+      "tracking_code": "ARS-104217",
+      "user_phone": "09362218490",
+      "user_name": "مهدی کاظمی",
+      "service_id": "custom_online_task",
+      "service_title": "درخواست خدمت اینترنتی یا ثبت آگهی سفارشی",
+      "category_id": "digital",
+      "fee_toman": 150000,
+      "base_cost_toman": 30000,
+      "operator_commission_toman": 48000,
+      "office_net_profit_toman": 72000,
+      "commission_rule_label": "سراسری: 40٪ از سود خالص",
+      "settlement_status": "settled",
+      "settlement_id": 1,
+      "status_code": "completed",
+      "notes": "",
+      "submitted_fields_json": "{}",
+      "attachment_url": null,
+      "estimated_minutes": 30,
+      "estimated_completion_at_ms": 1798384772723,
+      "admin_note": null,
+      "assigned_operator_id": 2,
+      "assigned_operator_name": "علی رضایی",
+      "assigned_at_ms": 1798383092723,
+      "started_at_ms": 1798383212723,
+      "completed_at_ms": 1798384412723,
+      "duration_minutes": 24,
+      "assignment_history": [
+        {
+          "at": "2026-12-27 14:51:32",
+          "fromOperatorId": null,
+          "fromOperatorName": "صف انتظار",
+          "toOperatorId": 2,
+          "toOperatorName": "علی رضایی",
+          "byAdminName": "آرسام سعادتی",
+          "note": "تخصیص اولیه"
+        }
+      ],
+      "created_at": "2026-12-27 14:49:32",
+      "updated_at": "2026-12-27 15:13:32"
+    },
+    {
+      "id": 18,
+      "tracking_code": "ARS-104218",
+      "user_phone": "09153389011",
+      "user_name": "فاطمه نوری",
+      "service_id": "fuel_card",
+      "service_title": "درخواست و پیگیری کارت سوخت المثنی",
+      "category_id": "vehicle",
+      "fee_toman": 45000,
+      "base_cost_toman": 14000,
+      "operator_commission_toman": 0,
+      "office_net_profit_toman": 0,
+      "commission_rule_label": "بدون پورسانت (ناموفق / لغو)",
+      "settlement_status": "unpaid",
+      "settlement_id": null,
+      "status_code": "cancelled",
+      "notes": "انصراف مشتری پیش از ثبت نهایی.",
+      "submitted_fields_json": "{}",
+      "attachment_url": null,
+      "estimated_minutes": 30,
+      "estimated_completion_at_ms": 1798376972723,
+      "admin_note": null,
+      "assigned_operator_id": 5,
+      "assigned_operator_name": "مریم احمدی",
+      "assigned_at_ms": 1798375292723,
+      "started_at_ms": 1798375412723,
+      "completed_at_ms": null,
+      "duration_minutes": null,
+      "assignment_history": [
+        {
+          "at": "2026-12-27 12:41:32",
+          "fromOperatorId": null,
+          "fromOperatorName": "صف انتظار",
+          "toOperatorId": 5,
+          "toOperatorName": "مریم احمدی",
+          "byAdminName": "آرسام سعادتی",
+          "note": "تخصیص اولیه"
+        }
+      ],
+      "created_at": "2026-12-27 12:39:32",
+      "updated_at": "2026-12-27 12:43:32"
+    },
+    {
+      "id": 19,
+      "tracking_code": "ARS-104219",
+      "user_phone": "09174401287",
+      "user_name": "امیر شریفی",
+      "service_id": "graphic_design",
+      "service_title": "طراحی لوگو، کارت ویزیت و بنر تبلیغاتی",
+      "category_id": "digital",
+      "fee_toman": 220000,
+      "base_cost_toman": 66000,
+      "operator_commission_toman": 25000,
+      "office_net_profit_toman": 129000,
+      "commission_rule_label": "اختصاصی: مبلغ ثابت",
+      "settlement_status": "settled",
+      "settlement_id": 1,
+      "status_code": "completed",
+      "notes": "",
+      "submitted_fields_json": "{}",
+      "attachment_url": null,
+      "estimated_minutes": 30,
+      "estimated_completion_at_ms": 1798301372723,
+      "admin_note": null,
+      "assigned_operator_id": 5,
+      "assigned_operator_name": "مریم احمدی",
+      "assigned_at_ms": 1798299692723,
+      "started_at_ms": 1798299812723,
+      "completed_at_ms": 1798302092723,
+      "duration_minutes": 42,
+      "assignment_history": [
+        {
+          "at": "2026-12-26 15:41:32",
+          "fromOperatorId": null,
+          "fromOperatorName": "صف انتظار",
+          "toOperatorId": 5,
+          "toOperatorName": "مریم احمدی",
+          "byAdminName": "آرسام سعادتی",
+          "note": "تخصیص اولیه"
+        }
+      ],
+      "created_at": "2026-12-26 15:39:32",
+      "updated_at": "2026-12-26 16:21:32"
+    },
+    {
+      "id": 20,
+      "tracking_code": "ARS-104220",
+      "user_phone": "09138812033",
+      "user_name": "زهرا جعفری",
+      "service_id": "car_transfer_tax",
+      "service_title": "محاسبه و راهنمای مالیات نقل‌وانتقال خودرو",
+      "category_id": "vehicle",
+      "fee_toman": 50000,
+      "base_cost_toman": 15000,
+      "operator_commission_toman": 14000,
+      "office_net_profit_toman": 21000,
+      "commission_rule_label": "سراسری: 40٪ از سود خالص",
+      "settlement_status": "settled",
+      "settlement_id": 1,
+      "status_code": "completed",
+      "notes": "",
+      "submitted_fields_json": "{}",
+      "attachment_url": null,
+      "estimated_minutes": 30,
+      "estimated_completion_at_ms": 1798292972723,
+      "admin_note": null,
+      "assigned_operator_id": 2,
+      "assigned_operator_name": "علی رضایی",
+      "assigned_at_ms": 1798291292723,
+      "started_at_ms": 1798291412723,
+      "completed_at_ms": 1798292192723,
+      "duration_minutes": 17,
+      "assignment_history": [
+        {
+          "at": "2026-12-26 13:21:32",
+          "fromOperatorId": null,
+          "fromOperatorName": "صف انتظار",
+          "toOperatorId": 2,
+          "toOperatorName": "علی رضایی",
+          "byAdminName": "آرسام سعادتی",
+          "note": "تخصیص اولیه"
+        }
+      ],
+      "created_at": "2026-12-26 13:19:32",
+      "updated_at": "2026-12-26 13:36:32"
+    },
+    {
+      "id": 21,
+      "tracking_code": "ARS-104221",
+      "user_phone": "09141193827",
+      "user_name": "پویا اکبری",
+      "service_id": "konkur_reg",
+      "service_title": "ثبت‌نام کنکور سراسری، ارشد و دکتری",
+      "category_id": "education",
+      "fee_toman": 120000,
+      "base_cost_toman": 36000,
+      "operator_commission_toman": 37800,
+      "office_net_profit_toman": 46200,
+      "commission_rule_label": "اختصاصی: 45٪ از سود خالص",
+      "settlement_status": "settled",
+      "settlement_id": 1,
+      "status_code": "completed",
+      "notes": "",
+      "submitted_fields_json": "{}",
+      "attachment_url": null,
+      "estimated_minutes": 30,
+      "estimated_completion_at_ms": 1798217972723,
+      "admin_note": null,
+      "assigned_operator_id": 3,
+      "assigned_operator_name": "سارا محمدی",
+      "assigned_at_ms": 1798216292723,
+      "started_at_ms": 1798216412723,
+      "completed_at_ms": 1798217372723,
+      "duration_minutes": 20,
+      "assignment_history": [
+        {
+          "at": "2026-12-25 16:31:32",
+          "fromOperatorId": null,
+          "fromOperatorName": "صف انتظار",
+          "toOperatorId": 3,
+          "toOperatorName": "سارا محمدی",
+          "byAdminName": "آرسام سعادتی",
+          "note": "تخصیص اولیه"
+        }
+      ],
+      "created_at": "2026-12-25 16:29:32",
+      "updated_at": "2026-12-25 16:49:32"
+    },
+    {
+      "id": 22,
+      "tracking_code": "ARS-104222",
+      "user_phone": "09124451120",
+      "user_name": "حسین مرادی",
+      "service_id": "plate_appointment",
+      "service_title": "نوبت‌دهی اینترنتی تعویض پلاک",
+      "category_id": "vehicle",
+      "fee_toman": 55000,
+      "base_cost_toman": 17000,
+      "operator_commission_toman": 21500,
+      "office_net_profit_toman": 16500,
+      "commission_rule_label": "اختصاصی: ترکیبی ثابت + 25٪ سود",
+      "settlement_status": "settled",
+      "settlement_id": 1,
+      "status_code": "completed",
+      "notes": "",
+      "submitted_fields_json": "{}",
+      "attachment_url": null,
+      "estimated_minutes": 30,
+      "estimated_completion_at_ms": 1798129172723,
+      "admin_note": null,
+      "assigned_operator_id": 4,
+      "assigned_operator_name": "رضا کریمی",
+      "assigned_at_ms": 1798127492723,
+      "started_at_ms": 1798127612723,
+      "completed_at_ms": 1798129232723,
+      "duration_minutes": 31,
+      "assignment_history": [
+        {
+          "at": "2026-12-24 15:51:32",
+          "fromOperatorId": null,
+          "fromOperatorName": "صف انتظار",
+          "toOperatorId": 4,
+          "toOperatorName": "رضا کریمی",
+          "byAdminName": "آرسام سعادتی",
+          "note": "تخصیص اولیه"
+        }
+      ],
+      "created_at": "2026-12-24 15:49:32",
+      "updated_at": "2026-12-24 16:20:32"
+    },
+    {
+      "id": 23,
+      "tracking_code": "ARS-104223",
+      "user_phone": "09127739904",
+      "user_name": "نگین فرهادی",
+      "service_id": "powerpoint_pro",
+      "service_title": "ساخت ارائه پاورپوینت دفاع و جلسات",
+      "category_id": "digital",
+      "fee_toman": 110000,
+      "base_cost_toman": 33000,
+      "operator_commission_toman": 34650,
+      "office_net_profit_toman": 42350,
+      "commission_rule_label": "اختصاصی: 45٪ از سود خالص",
+      "settlement_status": "settled",
+      "settlement_id": 1,
+      "status_code": "completed",
+      "notes": "",
+      "submitted_fields_json": "{}",
+      "attachment_url": null,
+      "estimated_minutes": 30,
+      "estimated_completion_at_ms": 1798040972723,
+      "admin_note": null,
+      "assigned_operator_id": 3,
+      "assigned_operator_name": "سارا محمدی",
+      "assigned_at_ms": 1798039292723,
+      "started_at_ms": 1798039412723,
+      "completed_at_ms": 1798040912723,
+      "duration_minutes": 29,
+      "assignment_history": [
+        {
+          "at": "2026-12-23 15:21:32",
+          "fromOperatorId": null,
+          "fromOperatorName": "صف انتظار",
+          "toOperatorId": 3,
+          "toOperatorName": "سارا محمدی",
+          "byAdminName": "آرسام سعادتی",
+          "note": "تخصیص اولیه"
+        }
+      ],
+      "created_at": "2026-12-23 15:19:32",
+      "updated_at": "2026-12-23 15:48:32"
+    },
+    {
+      "id": 24,
+      "tracking_code": "ARS-104224",
+      "user_phone": "09362218490",
+      "user_name": "مهدی کاظمی",
+      "service_id": "car_violation",
+      "service_title": "استعلام و راهنمای خلافی خودرو",
+      "category_id": "vehicle",
+      "fee_toman": 35000,
+      "base_cost_toman": 11000,
+      "operator_commission_toman": 9600,
+      "office_net_profit_toman": 14400,
+      "commission_rule_label": "سراسری: 40٪ از سود خالص",
+      "settlement_status": "settled",
+      "settlement_id": 1,
+      "status_code": "completed",
+      "notes": "",
+      "submitted_fields_json": "{}",
+      "attachment_url": null,
+      "estimated_minutes": 30,
+      "estimated_completion_at_ms": 1797956972723,
+      "admin_note": null,
+      "assigned_operator_id": 2,
+      "assigned_operator_name": "علی رضایی",
+      "assigned_at_ms": 1797955292723,
+      "started_at_ms": 1797955412723,
+      "completed_at_ms": 1797956072723,
+      "duration_minutes": 15,
+      "assignment_history": [
+        {
+          "at": "2026-12-22 16:01:32",
+          "fromOperatorId": null,
+          "fromOperatorName": "صف انتظار",
+          "toOperatorId": 2,
+          "toOperatorName": "علی رضایی",
+          "byAdminName": "آرسام سعادتی",
+          "note": "تخصیص اولیه"
+        }
+      ],
+      "created_at": "2026-12-22 15:59:32",
+      "updated_at": "2026-12-22 16:14:32"
+    },
+    {
+      "id": 25,
+      "tracking_code": "ARS-104225",
+      "user_phone": "09153389011",
+      "user_name": "فاطمه نوری",
+      "service_id": "resume_design",
+      "service_title": "طراحی رزومه حرفه‌ای فارسی و انگلیسی",
+      "category_id": "digital",
+      "fee_toman": 130000,
+      "base_cost_toman": 39000,
+      "operator_commission_toman": 25000,
+      "office_net_profit_toman": 66000,
+      "commission_rule_label": "اختصاصی: مبلغ ثابت",
+      "settlement_status": "settled",
+      "settlement_id": 1,
+      "status_code": "completed",
+      "notes": "",
+      "submitted_fields_json": "{}",
+      "attachment_url": null,
+      "estimated_minutes": 30,
+      "estimated_completion_at_ms": 1797865172723,
+      "admin_note": null,
+      "assigned_operator_id": 5,
+      "assigned_operator_name": "مریم احمدی",
+      "assigned_at_ms": 1797863492723,
+      "started_at_ms": 1797863612723,
+      "completed_at_ms": 1797865532723,
+      "duration_minutes": 36,
+      "assignment_history": [
+        {
+          "at": "2026-12-21 14:31:32",
+          "fromOperatorId": null,
+          "fromOperatorName": "صف انتظار",
+          "toOperatorId": 5,
+          "toOperatorName": "مریم احمدی",
+          "byAdminName": "آرسام سعادتی",
+          "note": "تخصیص اولیه"
+        }
+      ],
+      "created_at": "2026-12-21 14:29:32",
+      "updated_at": "2026-12-21 15:05:32"
+    },
+    {
+      "id": 26,
+      "tracking_code": "ARS-104226",
+      "user_phone": "09174401287",
+      "user_name": "امیر شریفی",
+      "service_id": "car_transfer_tax",
+      "service_title": "محاسبه و راهنمای مالیات نقل‌وانتقال خودرو",
+      "category_id": "vehicle",
+      "fee_toman": 50000,
+      "base_cost_toman": 15000,
+      "operator_commission_toman": 20750,
+      "office_net_profit_toman": 14250,
+      "commission_rule_label": "اختصاصی: ترکیبی ثابت + 25٪ سود",
+      "settlement_status": "settled",
+      "settlement_id": 1,
+      "status_code": "completed",
+      "notes": "",
+      "submitted_fields_json": "{}",
+      "attachment_url": null,
+      "estimated_minutes": 30,
+      "estimated_completion_at_ms": 1797776372723,
+      "admin_note": null,
+      "assigned_operator_id": 4,
+      "assigned_operator_name": "رضا کریمی",
+      "assigned_at_ms": 1797774692723,
+      "started_at_ms": 1797774812723,
+      "completed_at_ms": 1797776252723,
+      "duration_minutes": 28,
+      "assignment_history": [
+        {
+          "at": "2026-12-20 13:51:32",
+          "fromOperatorId": null,
+          "fromOperatorName": "صف انتظار",
+          "toOperatorId": 4,
+          "toOperatorName": "رضا کریمی",
+          "byAdminName": "آرسام سعادتی",
+          "note": "تخصیص اولیه"
+        }
+      ],
+      "created_at": "2026-12-20 13:49:32",
+      "updated_at": "2026-12-20 14:17:32"
+    }
+  ],
+  "orderMessages": [
+    {
+      "id": 1,
+      "order_id": 1,
+      "is_from_user": 0,
+      "sender_name": "سامانه آرسام",
+      "message_text": "سفارش شما با کد پیگیری ARS-104201 با موفقیت ثبت شد.",
+      "created_at": "2026-12-30 18:47:32"
+    },
+    {
+      "id": 2,
+      "order_id": 1,
+      "is_from_user": 1,
+      "sender_name": "حسین مرادی",
+      "message_text": "لطفاً عکس دوربین‌ها را هم ارسال کنید.",
+      "created_at": "2026-12-30 18:47:32"
+    },
+    {
+      "id": 3,
+      "order_id": 2,
+      "is_from_user": 0,
+      "sender_name": "سامانه آرسام",
+      "message_text": "سفارش شما با کد پیگیری ARS-104202 با موفقیت ثبت شد.",
+      "created_at": "2026-12-30 18:35:32"
+    },
+    {
+      "id": 4,
+      "order_id": 2,
+      "is_from_user": 1,
+      "sender_name": "نگین فرهادی",
+      "message_text": "رشته تجربی - منطقه ۱",
+      "created_at": "2026-12-30 18:35:32"
+    },
+    {
+      "id": 5,
+      "order_id": 3,
+      "is_from_user": 0,
+      "sender_name": "سامانه آرسام",
+      "message_text": "سفارش شما با کد پیگیری ARS-104203 با موفقیت ثبت شد.",
+      "created_at": "2026-12-30 18:41:32"
+    },
+    {
+      "id": 6,
+      "order_id": 3,
+      "is_from_user": 1,
+      "sender_name": "مهدی کاظمی",
+      "message_text": "ترجیحاً مرکز میثم تهران",
+      "created_at": "2026-12-30 18:41:32"
+    },
+    {
+      "id": 7,
+      "order_id": 4,
+      "is_from_user": 0,
+      "sender_name": "سامانه آرسام",
+      "message_text": "سفارش شما با کد پیگیری ARS-104204 با موفقیت ثبت شد.",
+      "created_at": "2026-12-30 18:28:32"
+    },
+    {
+      "id": 8,
+      "order_id": 4,
+      "is_from_user": 1,
+      "sender_name": "فاطمه نوری",
+      "message_text": "قالب دو زبانه فارسی و انگلیسی",
+      "created_at": "2026-12-30 18:28:32"
+    },
+    {
+      "id": 9,
+      "order_id": 5,
+      "is_from_user": 0,
+      "sender_name": "سامانه آرسام",
+      "message_text": "سفارش شما با کد پیگیری ARS-104205 با موفقیت ثبت شد.",
+      "created_at": "2026-12-30 17:39:32"
+    },
+    {
+      "id": 10,
+      "order_id": 5,
+      "is_from_user": 0,
+      "sender_name": "علی رضایی",
+      "message_text": "سفارش شما با موفقیت انجام و فایل نتیجه آماده دریافت است.",
+      "created_at": "2026-12-30 17:53:32"
+    },
+    {
+      "id": 11,
+      "order_id": 6,
+      "is_from_user": 0,
+      "sender_name": "سامانه آرسام",
+      "message_text": "سفارش شما با کد پیگیری ARS-104206 با موفقیت ثبت شد.",
+      "created_at": "2026-12-30 16:49:32"
+    },
+    {
+      "id": 12,
+      "order_id": 6,
+      "is_from_user": 0,
+      "sender_name": "سارا محمدی",
+      "message_text": "سفارش شما با موفقیت انجام و فایل نتیجه آماده دریافت است.",
+      "created_at": "2026-12-30 17:15:32"
+    },
+    {
+      "id": 13,
+      "order_id": 7,
+      "is_from_user": 0,
+      "sender_name": "سامانه آرسام",
+      "message_text": "سفارش شما با کد پیگیری ARS-104207 با موفقیت ثبت شد.",
+      "created_at": "2026-12-30 16:04:32"
+    },
+    {
+      "id": 14,
+      "order_id": 7,
+      "is_from_user": 0,
+      "sender_name": "سارا محمدی",
+      "message_text": "سفارش شما با موفقیت انجام و فایل نتیجه آماده دریافت است.",
+      "created_at": "2026-12-30 16:38:32"
+    },
+    {
+      "id": 15,
+      "order_id": 8,
+      "is_from_user": 0,
+      "sender_name": "سامانه آرسام",
+      "message_text": "سفارش شما با کد پیگیری ARS-104208 با موفقیت ثبت شد.",
+      "created_at": "2026-12-30 15:29:32"
+    },
+    {
+      "id": 16,
+      "order_id": 8,
+      "is_from_user": 0,
+      "sender_name": "رضا کریمی",
+      "message_text": "سفارش شما با موفقیت انجام و فایل نتیجه آماده دریافت است.",
+      "created_at": "2026-12-30 15:50:32"
+    },
+    {
+      "id": 17,
+      "order_id": 9,
+      "is_from_user": 0,
+      "sender_name": "سامانه آرسام",
+      "message_text": "سفارش شما با کد پیگیری ARS-104209 با موفقیت ثبت شد.",
+      "created_at": "2026-12-29 15:59:32"
+    },
+    {
+      "id": 18,
+      "order_id": 9,
+      "is_from_user": 0,
+      "sender_name": "علی رضایی",
+      "message_text": "سفارش شما با موفقیت انجام و فایل نتیجه آماده دریافت است.",
+      "created_at": "2026-12-29 16:18:32"
+    },
+    {
+      "id": 19,
+      "order_id": 10,
+      "is_from_user": 0,
+      "sender_name": "سامانه آرسام",
+      "message_text": "سفارش شما با کد پیگیری ARS-104210 با موفقیت ثبت شد.",
+      "created_at": "2026-12-29 14:59:32"
+    },
+    {
+      "id": 20,
+      "order_id": 10,
+      "is_from_user": 0,
+      "sender_name": "سارا محمدی",
+      "message_text": "سفارش شما با موفقیت انجام و فایل نتیجه آماده دریافت است.",
+      "created_at": "2026-12-29 15:21:32"
+    },
+    {
+      "id": 21,
+      "order_id": 11,
+      "is_from_user": 0,
+      "sender_name": "سامانه آرسام",
+      "message_text": "سفارش شما با کد پیگیری ARS-104211 با موفقیت ثبت شد.",
+      "created_at": "2026-12-29 13:49:32"
+    },
+    {
+      "id": 22,
+      "order_id": 11,
+      "is_from_user": 0,
+      "sender_name": "مریم احمدی",
+      "message_text": "سفارش شما با موفقیت انجام و فایل نتیجه آماده دریافت است.",
+      "created_at": "2026-12-29 14:37:32"
+    },
+    {
+      "id": 23,
+      "order_id": 12,
+      "is_from_user": 0,
+      "sender_name": "سامانه آرسام",
+      "message_text": "سفارش شما با کد پیگیری ARS-104212 با موفقیت ثبت شد.",
+      "created_at": "2026-12-29 12:29:32"
+    },
+    {
+      "id": 24,
+      "order_id": 12,
+      "is_from_user": 1,
+      "sender_name": "امیر شریفی",
+      "message_text": "تصویر برگ سبز ناخوانا بود و مشتری پاسخ نداد.",
+      "created_at": "2026-12-29 12:29:32"
+    },
+    {
+      "id": 25,
+      "order_id": 13,
+      "is_from_user": 0,
+      "sender_name": "سامانه آرسام",
+      "message_text": "سفارش شما با کد پیگیری ARS-104213 با موفقیت ثبت شد.",
+      "created_at": "2026-12-28 16:39:32"
+    },
+    {
+      "id": 26,
+      "order_id": 13,
+      "is_from_user": 0,
+      "sender_name": "علی رضایی",
+      "message_text": "سفارش شما با موفقیت انجام و فایل نتیجه آماده دریافت است.",
+      "created_at": "2026-12-28 16:55:32"
+    },
+    {
+      "id": 27,
+      "order_id": 14,
+      "is_from_user": 0,
+      "sender_name": "سامانه آرسام",
+      "message_text": "سفارش شما با کد پیگیری ARS-104214 با موفقیت ثبت شد.",
+      "created_at": "2026-12-28 14:39:32"
+    },
+    {
+      "id": 28,
+      "order_id": 14,
+      "is_from_user": 0,
+      "sender_name": "سارا محمدی",
+      "message_text": "سفارش شما با موفقیت انجام و فایل نتیجه آماده دریافت است.",
+      "created_at": "2026-12-28 15:07:32"
+    },
+    {
+      "id": 29,
+      "order_id": 15,
+      "is_from_user": 0,
+      "sender_name": "سامانه آرسام",
+      "message_text": "سفارش شما با کد پیگیری ARS-104215 با موفقیت ثبت شد.",
+      "created_at": "2026-12-28 11:59:32"
+    },
+    {
+      "id": 30,
+      "order_id": 15,
+      "is_from_user": 0,
+      "sender_name": "رضا کریمی",
+      "message_text": "سفارش شما با موفقیت انجام و فایل نتیجه آماده دریافت است.",
+      "created_at": "2026-12-28 12:26:32"
+    },
+    {
+      "id": 31,
+      "order_id": 16,
+      "is_from_user": 0,
+      "sender_name": "سامانه آرسام",
+      "message_text": "سفارش شما با کد پیگیری ARS-104216 با موفقیت ثبت شد.",
+      "created_at": "2026-12-27 17:09:32"
+    },
+    {
+      "id": 32,
+      "order_id": 16,
+      "is_from_user": 0,
+      "sender_name": "سارا محمدی",
+      "message_text": "سفارش شما با موفقیت انجام و فایل نتیجه آماده دریافت است.",
+      "created_at": "2026-12-27 17:30:32"
+    },
+    {
+      "id": 33,
+      "order_id": 17,
+      "is_from_user": 0,
+      "sender_name": "سامانه آرسام",
+      "message_text": "سفارش شما با کد پیگیری ARS-104217 با موفقیت ثبت شد.",
+      "created_at": "2026-12-27 14:49:32"
+    },
+    {
+      "id": 34,
+      "order_id": 17,
+      "is_from_user": 0,
+      "sender_name": "علی رضایی",
+      "message_text": "سفارش شما با موفقیت انجام و فایل نتیجه آماده دریافت است.",
+      "created_at": "2026-12-27 15:13:32"
+    },
+    {
+      "id": 35,
+      "order_id": 18,
+      "is_from_user": 0,
+      "sender_name": "سامانه آرسام",
+      "message_text": "سفارش شما با کد پیگیری ARS-104218 با موفقیت ثبت شد.",
+      "created_at": "2026-12-27 12:39:32"
+    },
+    {
+      "id": 36,
+      "order_id": 18,
+      "is_from_user": 1,
+      "sender_name": "فاطمه نوری",
+      "message_text": "انصراف مشتری پیش از ثبت نهایی.",
+      "created_at": "2026-12-27 12:39:32"
+    },
+    {
+      "id": 37,
+      "order_id": 19,
+      "is_from_user": 0,
+      "sender_name": "سامانه آرسام",
+      "message_text": "سفارش شما با کد پیگیری ARS-104219 با موفقیت ثبت شد.",
+      "created_at": "2026-12-26 15:39:32"
+    },
+    {
+      "id": 38,
+      "order_id": 19,
+      "is_from_user": 0,
+      "sender_name": "مریم احمدی",
+      "message_text": "سفارش شما با موفقیت انجام و فایل نتیجه آماده دریافت است.",
+      "created_at": "2026-12-26 16:21:32"
+    },
+    {
+      "id": 39,
+      "order_id": 20,
+      "is_from_user": 0,
+      "sender_name": "سامانه آرسام",
+      "message_text": "سفارش شما با کد پیگیری ARS-104220 با موفقیت ثبت شد.",
+      "created_at": "2026-12-26 13:19:32"
+    },
+    {
+      "id": 40,
+      "order_id": 20,
+      "is_from_user": 0,
+      "sender_name": "علی رضایی",
+      "message_text": "سفارش شما با موفقیت انجام و فایل نتیجه آماده دریافت است.",
+      "created_at": "2026-12-26 13:36:32"
+    },
+    {
+      "id": 41,
+      "order_id": 21,
+      "is_from_user": 0,
+      "sender_name": "سامانه آرسام",
+      "message_text": "سفارش شما با کد پیگیری ARS-104221 با موفقیت ثبت شد.",
+      "created_at": "2026-12-25 16:29:32"
+    },
+    {
+      "id": 42,
+      "order_id": 21,
+      "is_from_user": 0,
+      "sender_name": "سارا محمدی",
+      "message_text": "سفارش شما با موفقیت انجام و فایل نتیجه آماده دریافت است.",
+      "created_at": "2026-12-25 16:49:32"
+    },
+    {
+      "id": 43,
+      "order_id": 22,
+      "is_from_user": 0,
+      "sender_name": "سامانه آرسام",
+      "message_text": "سفارش شما با کد پیگیری ARS-104222 با موفقیت ثبت شد.",
+      "created_at": "2026-12-24 15:49:32"
+    },
+    {
+      "id": 44,
+      "order_id": 22,
+      "is_from_user": 0,
+      "sender_name": "رضا کریمی",
+      "message_text": "سفارش شما با موفقیت انجام و فایل نتیجه آماده دریافت است.",
+      "created_at": "2026-12-24 16:20:32"
+    },
+    {
+      "id": 45,
+      "order_id": 23,
+      "is_from_user": 0,
+      "sender_name": "سامانه آرسام",
+      "message_text": "سفارش شما با کد پیگیری ARS-104223 با موفقیت ثبت شد.",
+      "created_at": "2026-12-23 15:19:32"
+    },
+    {
+      "id": 46,
+      "order_id": 23,
+      "is_from_user": 0,
+      "sender_name": "سارا محمدی",
+      "message_text": "سفارش شما با موفقیت انجام و فایل نتیجه آماده دریافت است.",
+      "created_at": "2026-12-23 15:48:32"
+    },
+    {
+      "id": 47,
+      "order_id": 24,
+      "is_from_user": 0,
+      "sender_name": "سامانه آرسام",
+      "message_text": "سفارش شما با کد پیگیری ARS-104224 با موفقیت ثبت شد.",
+      "created_at": "2026-12-22 15:59:32"
+    },
+    {
+      "id": 48,
+      "order_id": 24,
+      "is_from_user": 0,
+      "sender_name": "علی رضایی",
+      "message_text": "سفارش شما با موفقیت انجام و فایل نتیجه آماده دریافت است.",
+      "created_at": "2026-12-22 16:14:32"
+    },
+    {
+      "id": 49,
+      "order_id": 25,
+      "is_from_user": 0,
+      "sender_name": "سامانه آرسام",
+      "message_text": "سفارش شما با کد پیگیری ARS-104225 با موفقیت ثبت شد.",
+      "created_at": "2026-12-21 14:29:32"
+    },
+    {
+      "id": 50,
+      "order_id": 25,
+      "is_from_user": 0,
+      "sender_name": "مریم احمدی",
+      "message_text": "سفارش شما با موفقیت انجام و فایل نتیجه آماده دریافت است.",
+      "created_at": "2026-12-21 15:05:32"
+    },
+    {
+      "id": 51,
+      "order_id": 26,
+      "is_from_user": 0,
+      "sender_name": "سامانه آرسام",
+      "message_text": "سفارش شما با کد پیگیری ARS-104226 با موفقیت ثبت شد.",
+      "created_at": "2026-12-20 13:49:32"
+    },
+    {
+      "id": 52,
+      "order_id": 26,
+      "is_from_user": 0,
+      "sender_name": "رضا کریمی",
+      "message_text": "سفارش شما با موفقیت انجام و فایل نتیجه آماده دریافت است.",
+      "created_at": "2026-12-20 14:17:32"
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "user_phone": "*",
+      "title": "تخفیف ثبت‌نام کنکور و آزمون‌های استخدامی",
+      "body": "تا پایان هفته کلیه خدمات ثبت‌نام آموزشی با اولویت بررسی سریع انجام می‌شود.",
+      "notif_type": "promo",
+      "is_read": 0,
+      "created_at": "2026-12-28 18:59:32"
+    },
+    {
+      "id": 2,
+      "user_phone": "09124451120",
+      "title": "تکمیل سفارش خلافی خودرو",
+      "body": "گزارش کامل خلافی خودرو شما آماده مشاهده در بخش سفارش‌ها است.",
+      "notif_type": "order",
+      "is_read": 1,
+      "created_at": "2026-12-29 18:59:32"
+    }
+  ],
+  "settlements": [
+    {
+      "id": 1,
+      "operator_id": 2,
+      "operator_name": "علی رضایی",
+      "order_count": 3,
+      "gross_fee_toman": 235000,
+      "base_cost_toman": 66000,
+      "commission_toman": 67600,
+      "office_net_toman": 101400,
+      "reference_code": "PAY-1405-0102",
+      "note": "تسویه دوره اول هفته گذشته",
+      "settled_by": "آرسام سعادتی",
+      "created_at": "2026-12-28 18:59:32"
+    }
+  ],
+  "counters": {
+    "adminId": 5,
+    "userId": 7,
+    "orderId": 26,
+    "messageId": 52,
+    "notificationId": 2,
+    "settlementId": 1
+  }
+}

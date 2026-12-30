@@ -1,0 +1,6 @@
+{
+  "name": "پنل مدیریت کافی نت آرسام",
+  "description": "پنل مدیریت دسته‌بندی‌ها، خدمات، فرم‌ساز پویا، بنرها، سفارش‌ها، کاربران و اعلان‌های کافی نت آرسام",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
